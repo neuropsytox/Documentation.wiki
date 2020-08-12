@@ -3,11 +3,13 @@ Welcome to the PsiLANTRO Lab Documentation wiki!
 The purpose of the wiki is to provide documentation about the use of software and other references at the lab.
 
 ### I'm new to the lab, what should I do first?
-Visit the [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentation/wiki/Lab-Manual-and-Code-of-Conduct). I will assume everyone with more than a week in the lab would have read this document and will adhere to it.
+
+If you are new to the lab, first visit the [Lab Manual & Code of Conduct](https://psilantrolab.github.io/psilantrolab-manual). 
+I will assume everyone with more than a week in the lab would have read this document and will adhere to it.
 
 ## Quick Reference Guide
 
-### [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentation/wiki/Lab-Manual-and-Code-of-Conduct)
+### [Lab Manual & Code of Conduct](https://psilantrolab.github.io/psilantrolab-manual)
 
 |Rats | Mice | Humans
 |-----|------|-------
