@@ -31,6 +31,7 @@ Materials
 |Gadobutrol 1 mmol/mL (604.72 mg/mL)|
 
 
+$$\frac(4\mu M(450)
 
 1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats, because both dose and volume contribute to speed of death. 
 
