@@ -1,4 +1,3 @@
-# Fixed Brains 
 
 ### To provide better resolution and SNR and to avoid motion artefacts 
 
@@ -23,7 +22,7 @@ Materials
 |Distilled water|
 |Paraformaldehyde powder, 95 % |
 
-|Postfixation solution|
+|Posfixation solution|
 |---------------------|
 |PBS 10X |
 |Sodium azide 0.02% |
