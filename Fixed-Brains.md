@@ -38,7 +38,7 @@
 ## Solution preparation 
 
 4% Paraformaldehyde solution
-_
+---
 
 
 ## Procedure
