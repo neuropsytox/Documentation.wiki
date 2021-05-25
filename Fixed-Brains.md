@@ -1,6 +1,7 @@
 
 ### To provide better resolution and SNR and to avoid motion artefacts 
-Adapted from Lerch, Sled & Henkelman., (2011) by M.Sc Luis A. Trujillo
+
+*Adapted from Lerch, Sled & Henkelman., (2011) by M.Sc Trujillo, Luis A.*
 
 Materials 
 
@@ -28,6 +29,8 @@ Materials
 |PBS 10X |
 |Sodium azide 0.02% |
 |Gadobutrol 1 mmol/mL (604.72 mg/mL)|
+
+
 
 1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats, because both dose and volume contribute to speed of death. 
 
