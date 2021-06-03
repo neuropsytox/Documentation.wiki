@@ -56,6 +56,8 @@ Fixation solution
 
 First you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be the half of the fixation solution, then add your 4% of powder (calculated by the total of volume of the fixation solution)  in the half of water volume. 
 
+> Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)  
+> Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
 
 
 
@@ -79,6 +81,6 @@ Fixed Brains. To provide better resolution and SNR and to avoid motion artefacts
 
 # References 
 
-Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. 2011;711:349-61. doi: 10.1007/978-1-61737-992-5_17. PMID: 21279611. 
+Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. (2011) ;711:349-61. doi: 10.1007/978-1-61737-992-5_17. PMID: 21279611. 
 
 Zatroch, K.K., Knight, C.G., Reimer, J.N. et al. Refinement of intraperitoneal injection of sodium pentobarbital for euthanasia in laboratory rats (Rattus norvegicus). BMC Vet Res 13, 60 (2016). https://doi.org/10.1186/s12917-017-0982-y
