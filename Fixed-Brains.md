@@ -40,19 +40,23 @@
 4% Paraformaldehyde solution
 -----------------------------
 
-1) Weigh the PFA powder first. To find out how much, you must obtain what is the 4% of your total liquid. 
+1. Weigh the PFA powder first. To find out how much, you must obtain what is the 4% of your total liquid. 
 
 > PFA 4% = (1000 ml)(0.04) 
 
-2) Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
+2. Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
 
-3) Let it cool until room temperature. 
+3. Let it cool until room temperature. 
 
 Notes: 
 PFA is a chemical highly toxic to skin and mucous membranes, be sure to use adequate protection to handle the powder and the solution.  
 
 Fixation solution
 -----------------------------
+
+First you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be the half of the fixation solution, then add your 4% of powder (calculated by the total of volume of the fixation solution)  in the half of water volume. 
+
+1. 
 
 ---
 
