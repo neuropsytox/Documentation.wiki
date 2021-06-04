@@ -35,9 +35,9 @@
 |-------------|
 |Pentobarbital sodium 65 mg/ml|
 
-## Solution preparation 
+# Solution preparation 
 
-# 4% Paraformaldehyde solution
+4% Paraformaldehyde solution
 -----------------------------
 
 1. Weigh the PFA powder first. To find out how much, you must obtain what is the 4% of your total liquid. 
@@ -51,7 +51,7 @@
 Notes: 
 PFA is a chemical highly toxic to skin and mucous membranes, be sure to use adequate protection to handle the powder and the solution.  
 
-# Fixation solution
+Fixation solution
 -----------------------------
 
 First you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be the half of the fixation solution, then add your 4% of powder (calculated by the total of volume of the fixation solution)  in the half of water volume. 
