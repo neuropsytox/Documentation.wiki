@@ -1,4 +1,3 @@
-# Surgical Implantation of Chronic Neural Carbon Fiber Electrodes
  Guide to the brain electrode implantation surgical procedure
 
 ##### Subjects: 
