@@ -46,11 +46,10 @@
 
 2. Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
 
-> **Using sodium hydroxide concentrate 0.1 M solution** 
->
->>> *Based on MsC Student Juan Pablo Maya preparation method*
->
->  For each liter of PFA% add 24 to 30 ml of sodium hydroxide concentrate 0.1 M or 480 to 600 drops. This will clarify the solution. Continue   stirring and control the temperature to stay at ~57° C
+**Using sodium hydroxide concentrate 0.1 M solution** 
+*Based on M.Sc student Juan Pablo Maya preparation method*
+>>
+>>>>  For each liter of PFA% add 24 to 30 ml of sodium hydroxide concentrate 0.1 M or 480 to 600 drops. This will clarify the solution. Continue   stirring and control the temperature to stay at ~57° C
 
 3. Let it cool until room temperature. 
 
@@ -69,8 +68,21 @@ First you must consider the concentration of your PFA 4% solution. If it was int
 > PBS 10X 
 > Total amount of the solution = (4% Paraformaldehyde solution volume) +  Gadobutrol volume + Heparin volume + PBS 10X volume + With Distilled water go to the total amount of solution that you want.  
 
-Example: 
+**Example:** 
 
+I need to prepare the fixation solution for 4 rats, then am gonna need 800 ml (200 ml per rat). 
+
+Total needed 800 ml
+
+To prepare PFA at 4% use 400 ml of water and (800 X 0.04%) 32 gr. of PFA powder. 
+This will be the half of the total amount needed. 
+
+> Gadobutrol (ml) = [4microM (800 ml)] / (500 microM) = 6.4 ml   
+> Heparin (ml) = [10 (800 ml)] / (5000 UI/ml) =  1.6 ml 
+> PBS 10X  = 80 ml 
+> 6.4 ml Gadobutrol + 1.6 ml Heparin + 80 ml PBS = 88 ml to 400 ml, add 320 ml of distilled water. 
+    
+ 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
 
 
 Posfixation solution
