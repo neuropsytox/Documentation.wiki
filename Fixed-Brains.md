@@ -65,7 +65,9 @@ First you must consider the concentration of your PFA 4% solution. If it was int
 
 > Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)  
 > Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
+>
 > PBS 10X 
+>
 > Total amount of the solution = (4% Paraformaldehyde solution volume) +  Gadobutrol volume + Heparin volume + PBS 10X volume + With Distilled water go to the total amount of solution that you want.  
 
 **Example:** 
@@ -77,12 +79,15 @@ Total needed 800 ml
 To prepare PFA at 4% use 400 ml of water and (800 X 0.04%) 32 gr. of PFA powder. 
 This will be the half of the total amount needed. 
 
-> Gadobutrol (ml) = [4microM (800 ml)] / (500 microM) = 6.4 ml   
+> Gadobutrol (ml) = [4microM (800 ml)] / (500 microM) = 6.4 ml  
+> 
 > Heparin (ml) = [10 (800 ml)] / (5000 UI/ml) =  1.6 ml 
+>
 > PBS 10X  = 80 ml 
+>
 > 6.4 ml Gadobutrol + 1.6 ml Heparin + 80 ml PBS = 88 ml to 400 ml, add 320 ml of distilled water. 
-    
- 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
+>   
+> 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
 
 
 Posfixation solution
