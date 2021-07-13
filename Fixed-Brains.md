@@ -46,7 +46,13 @@
 
 2. Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
 
+> **Using sodium hydroxide concentrate 0.1 M solution** 
+> * Based on MsC Student Juan Pablo Maya preparation method*
+>  For each liter of PFA% add 24 to 30 ml of sodium hydroxide concentrate 0.1 M or 480 to 600 drops. This will clarify the solution. Continue   stirring and control the temperature to stay at ~57° C
+
 3. Let it cool until room temperature. 
+
+4. Filter the solution if necessary. 
 
 Notes: 
 PFA is a chemical highly toxic to skin and mucous membranes, be sure to use adequate protection to handle the powder and the solution.  
