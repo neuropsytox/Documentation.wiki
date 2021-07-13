@@ -48,7 +48,7 @@
 
 > **Using sodium hydroxide concentrate 0.1 M solution** 
 >
-> *Based on MsC Student Juan Pablo Maya preparation method*
+>>> *Based on MsC Student Juan Pablo Maya preparation method*
 >
 >  For each liter of PFA% add 24 to 30 ml of sodium hydroxide concentrate 0.1 M or 480 to 600 drops. This will clarify the solution. Continue   stirring and control the temperature to stay at ~57° C
 
