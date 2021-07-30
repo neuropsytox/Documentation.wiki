@@ -1,7 +1,7 @@
 
 ### To provide better resolution and SNR and to avoid motion artefacts 
 
-*Adapted from Lerch, Sled & Henkelman., (2011) by M.Sc Trujillo, Luis A.*
+*Adapted from Lerch, Sled & Henkelman., (2011) by [Ph.D. Student M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)*
 
 ## Materials 
 
@@ -47,7 +47,7 @@
 2. Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
 
 **Using sodium hydroxide concentrate 0.1 M solution** 
-*Based on M.Sc student Juan Pablo Maya preparation method*
+*Based on [M.Sc student M.D. Juan Pablo Maya ](https://github.com/JMaya24) preparation method*
 >>
 >>>>  For each liter of PFA% add 24 to 30 ml of sodium hydroxide concentrate 0.1 M or 480 to 600 drops. This will clarify the solution. Continue   stirring and control the temperature to stay at ~57° C
 
