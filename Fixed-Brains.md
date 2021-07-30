@@ -100,14 +100,13 @@ You'll need this solution to store your samples, so the amount of solution will 
 
 Hypothetically if you are interested in preparing 200 ml of this solution, follow the next: 
 
-PBS 10X = 20 ml
+> PBS 10X = 20 ml
 
-Sodium azide = 0.04 gr  
+> Sodium azide = 0.04 gr  
 
-Gadobutrol = 1.6 ml  
+> Gadobutrol = 1.6 ml  
 
-+ 
-Distilled water = 178.36 ml 
+> + Distilled water = 178.36 ml 
 
 ---
 
