@@ -119,6 +119,6 @@ Hypothetically if you are interested in preparing 200 ml of this solution, follo
 
 # References 
 
-Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. (2011) ;711:349-61. http://doi: 10.1007/978-1-61737-992-5_17. PMID: 21279611. 
+Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. (2011) ;711:349-61. http://doi.org/10.1007/978-1-61737-992-5_17. PMID: 21279611. 
 
 Zatroch, K.K., Knight, C.G., Reimer, J.N. et al. Refinement of intraperitoneal injection of sodium pentobarbital for euthanasia in laboratory rats (Rattus norvegicus). BMC Vet Res 13, 60 (2016). https://doi.org/10.1186/s12917-017-0982-y
