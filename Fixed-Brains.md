@@ -92,12 +92,21 @@ This will be the half of the total amount needed.
 
 Posfixation solution
 -----------------------------
+You'll need this solution to store your samples, so the amount of solution will depend on how much sample you have collected. 
 
+1. PBS 10X 
+2. Sodium azide 0.02%
+3. Gadobutrol 1 mmol/ml (604.72 mg/ml)
 
-Fixed Brains. To provide better resolution and SNR and to avoid motion artefacts, mouse brains are fixed and scanned overnight. Mice are anaesthetized with a combination of Ketamine (Pfizer, Kirkland, QC) (100 mg/kg) and Rompun (Bayer Inc., Toronto, ON) (20 mg/kg) via intraperitoneal injection. Thoracic cavities are opened, and animals are perfused through the left cardiac ventricle with 30 mL of phosphate-buffered saline (PBS) (pH 7.4) at room temperature (25 °C) at a rate of approximately 100 mL/h (see Note 6). This is followed by infusion with 30 mL of iced 4% paraformaldehyde (PFA) plus 2 mM ProHance in PBS at the same rate. Following perfusion, the heads are removed along with the skin, lower jaw, ears, and the cartilaginous nose tip. The remaining skull structures are allowed to postfix in 4% PFA plus 2 mM ProHance at 4 °C for 12 h. The skulls are then transferred to solution containing 1X PBS + 0.02% sodium azide + 2 mM ProHance for 4 days at 15°C. MRIs can then be acquired no sooner than 4 days and not longer than 2.5 months postfixation. (Lerch 2010)
+Hypothetically if you are interested in preparing 200 ml of this solution, follow the next: 
+
+PBS 10X = 20 ml
+Sodium azide = 0.04 gr  
+Gadobutrol = 1.6 ml  
++ 
+Distilled water = 178.36 ml 
 
 ---
-
 
 
 ## Procedure
