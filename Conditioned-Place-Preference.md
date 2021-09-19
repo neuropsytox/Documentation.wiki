@@ -3,22 +3,22 @@
 Conditioned place preference (CPP) continues to be one of the most popular models to study the motivational effects of drugs and non-drug treatments in experimental animals.
 
 Material
-*Cajas de CPP: Medidas
-*Ácido acético  (Condicionamiento de olor, no aversivo para las ratas) * Referencia
-*3 Cronómetros  
+* Cajas de CPP: Medidas
+* Ácido acético  (Condicionamiento de olor, no aversivo para las ratas) * Referencia
+* 3 Cronómetros  
  
 Procedimiento 
 
 | Sesión | Pasos | Caja negra | Caja blanca | Duración |
 | ------ | ------------- | ------------ | ------------- |------------ | 
-1- Pre-test | Colocar la rata en compartimiento gris, pasado 1 min, levantar compartimientos y contabilizar tiempos en cada caja (determinar caja de preferencia). | Piso liso No luz CH₃COOH | Piso rugoso luz | 10 - 15 min 
+1- Pre-test | Colocar la rata en compartimiento gris, pasado 1 min / 10 segundos, levantar compartimientos y contabilizar tiempos en cada caja (determinar caja de preferencia). | Piso liso No luz CH₃COOH | Piso rugoso luz | 10 - 15 min 
 2- C | Colocar el animal en la caja de preferencia (Caja negra). | Mostrar el Ec | Na | 30 min 
 3- NC | Colocar el animal en caja de no preferencia (Caja Blanca). | Na |No  mostrar el Ec, pero si el E. | 30 min 
 4- C | Colocar el animal en la caja de preferencia (Caja negra). | Mostrar el Ec | Na | 30 min 
 5- NC | Colocar el animal en caja de no preferencia (Caja Blanca). | Na | No  mostrar el Ec, pero si el E. | 30 min 
 6- C | Colocar el animal en la caja de preferencia (Caja negra). | Mostrar el Ec | Na | 30 min 
 7- NC | Colocar el animal en caja de no preferencia (Caja Blanca). | Na | No  mostrar el Ec, pero si el E. | 30 min 
-8- Test | Colocar la rata en compartimiento gris, pasado 1 min/ 10 segundos, levantar compartimientos y contabilizar tiempos en cada caja (determinar caja de preferencia). | Piso liso No luz CH₃COOH | Piso rugoso luz | 10 - 15 min 
+8- Test | Colocar la rata en compartimiento gris, pasado 1 min / 10 segundos, levantar compartimientos y contabilizar tiempos en cada caja (determinar caja de preferencia). | Piso liso No luz CH₃COOH | Piso rugoso luz | 10 - 15 min 
 
 NC: No condicionamiento; N: Condicionamiento.
 
