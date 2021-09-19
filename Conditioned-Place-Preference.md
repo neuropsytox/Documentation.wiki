@@ -3,9 +3,9 @@
 Conditioned place preference (CPP) continues to be one of the most popular models to study the motivational effects of drugs and non-drug treatments in experimental animals.
 
 Material
-> Cajas de CPP: Medidas
-> Ácido acético  (Condicionamiento de olor, no aversivo para las ratas) * Referencia
-> 3 Cronómetros  
+*Cajas de CPP: Medidas
+*Ácido acético  (Condicionamiento de olor, no aversivo para las ratas) * Referencia
+*3 Cronómetros  
  
 Procedimiento 
 
