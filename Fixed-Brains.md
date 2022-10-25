@@ -96,7 +96,7 @@ You'll need this solution to store your samples, so the amount of solution will 
 
 1. PBS 10X 
 2. Sodium azide 0.02%
-3. Gadobutrol 1 mmol/ml (604.72 mg/ml)
+3. Gadobutrol 1 mmol/ml (604.72 mg/ml) * Add at the end to calculate for any errors, due to the high cost of this solution.
 
 Hypothetically if you are interested in preparing 200 ml of this solution, follow the next: 
 
@@ -107,6 +107,8 @@ Hypothetically if you are interested in preparing 200 ml of this solution, follo
 > Gadobutrol = 1.6 ml  
 
 > + Distilled water = 178.36 ml 
+
+Consider a margin of error of 50 ml per rat.
 
 ---
 
