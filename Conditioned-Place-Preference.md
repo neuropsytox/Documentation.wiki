@@ -1,8 +1,18 @@
-> Escrito por Diego Ángeles-Valdéz
+> Escrito por Diego Angeles-Valdez
 
 Conditioned place preference (CPP) continues to be one of the most popular models to study the motivational effects of drugs and non-drug treatments in experimental animals.
 
 Material
+
+| Material | Unit  | Observation |
+| ------ | ------------- | ------------ |
+| CPP box | 1  | None |
+| Material | Unit  | Observation |
+| Material | Unit  | Observation |
+| Material | Unit  | Observation |
+| Material | Unit  | Observation |
+
+
 * Cajas de CPP: Medidas
 * Ácido acético  (Condicionamiento de olor, no aversivo para las ratas) * Referencia
 * 3 Cronómetros  
