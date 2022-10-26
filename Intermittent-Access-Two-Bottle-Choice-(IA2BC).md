@@ -19,7 +19,7 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 
 |Measures |
 |-----------------|
-|-------- | --------|
+|-----|------|
 |PBS 10X |
 |Heparin sodium 5,000 IU/ml |
 |Gadobutrol 1 mmol/mL (604.72 mg/mL)|
