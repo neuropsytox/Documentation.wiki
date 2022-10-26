@@ -1,7 +1,7 @@
 
 ### To provide better resolution and SNR and to avoid motion artifacts 
 
-*Adapted from Lerch, Sled & Henkelman., (2011) by [Ph.D. Student M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)*
+*Adapted from Lerch, Sled & Henkelman., (2011) by [Ph.D.M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)*
 
 ## Materials 
 
@@ -39,17 +39,17 @@
 |-------------|
 |Extractor hood|
 |Magnetic Stirrer hot plate|
-|1 Magnetic stirrer|
+|2 Magnetic stirrer|
 |Analytical scale (for small weights < 1 gr)|
 |Digital scale (for weights > 1 grs|
 |3 Beaker or Erlenmeyer matraz of 1 lt (If your volume would be more than 1 lt, use a bigger beaker)|
-|Multiple glass storage containers with lids (Take into account your intended volume of every solution for consider the quantity of your storage containers)and for the fixation solution, use ambar glass containers if possible, if not, you could use something to cover like aluminium foil|
+|Multiple glass storage containers with lids (Take into account your intended volume of every solution for consider the quantity of your storage containers)and for the fixation solution, use amber glass containers if possible, if not, you could use something to cover like aluminum foil|
 |2 graduated cylinders|
 
-## It is a good practice to measure every volume separately (in differents graduated cylinders or syringes). Be sure to wash before use all the materials to avoid contamination.
+# It is a good practice to measure every volume separately (in different graduated cylinders or syringes). Be sure to wash before using all the materials to avoid contamination.
 
 
-# Solution preparation 
+## Solution preparation 
 
 Perfusion solution
 -----------------------------
@@ -61,7 +61,7 @@ Perfusion solution
 > Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)
 > + Distilled water = (The necessary volume to reach the final desired volume after the sum of the previous)
 
-> Use a beaker and a magnetic stirrer to make the solution, not heating needed. Storage in the refrigerator. Filter if needed. 
+Use a beaker and a magnetic stirrer to make the solution, no heating is needed. Storage in the refrigerator in a storage container with a lid. Filter if needed. 
 
 
 4% Paraformaldehyde solution
@@ -88,7 +88,7 @@ PFA is a chemical highly toxic to skin and mucous membranes, be sure to use adeq
 Fixation solution
 -----------------------------
 
-First, you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be half of the fixation solution, then add your 4% of powder (calculated by the total volume of the fixation solution)  in the half of the water volume. 
+First, you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be half of the fixation solution, then add your 4% of powder (calculated by the total volume of the fixation solution) in half of the water volume. 
 
 > Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)  
 > Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
@@ -116,7 +116,7 @@ This will be half of the total amount needed.
 >   
 > 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
 
-***** It is ideal to use your fixation solution in the first 72 hrs because the solution will re-polymerize during storage it is best to use immediately or within a few days. Storage in a refrigerator (4 Centigrades) until use (Paraformaldehyde, Formadehyde and Formalin | Light Microscopy Core Facility, n.d.) ***** 
+***** It is ideal to use your fixation solution in the first 72 hrs because the solution will re-polymerize during storage it is best to use it immediately or within a few days. Storage in a refrigerator (4 Centigrades) until use (Paraformaldehyde, Formaldehyde, and Formalin | Light Microscopy Core Facility, n.d.) ***** 
 
 
 Posfixation solution
@@ -139,13 +139,17 @@ Hypothetically if you are interested in preparing 200 ml of this solution, follo
 
 Consider a margin of error of 50 ml per rat.
 
----
+Storage in a container with a lid in the refrigerator. Avoid contact with eyes and mucous when manage. 
 
+---
+###Transcardiac perfusion
 
 ## Procedure
 
-1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats, because both dose and volume contribute to speed of death. 
-2. 
+Be careful handling the rats, and protect always your hands. Ask for help if needed. If you notice that the rat is uneasy, you may want to give'em time to calm down. It will facilitate the anesthesia induction effect. 
+
+1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats because both dose and volume contribute to the speed of death. 
+2. Wait until profound anesthesia is reached (paralyzed vibrissae, no blinking, no limb movement, no withdrawal to painful stimuli).  
 3. 
 
 
