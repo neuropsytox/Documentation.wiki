@@ -1,5 +1,5 @@
 
-### To provide better resolution and SNR and to avoid motion artifacts 
+#### To provide better resolution and SNR and to avoid motion artifacts 
 
 *Adapted from Lerch, Sled & Henkelman., (2011) by [Ph.D.M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)*
 
@@ -144,13 +144,25 @@ Storage in a container with a lid in the refrigerator. Avoid contact with eyes a
 ---
 # Transcardiac perfusion
 
+|Materials|
+|---------|
+|Perfusion pump|
+|Pump hoses|
+|Hypodermic needles 21G with a sanded edge (are sanded by the user)|
+|Dissecting forceps|
+|Fine scissors|
+|Tissue scissors|
+|Two hemostatic forceps|
+|Curette|
+
 ## Procedure
 
 Be careful handling the rats, and protect always your hands. Ask for help if needed. If you notice that the rat is uneasy, you may want to give'em time to calm down. It will facilitate the anesthesia induction effect. 
 
-1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats because both dose and volume contribute to the speed of death. 
+1. Rodents are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats because both dose and volume contribute to the speed of death. 
 2. Wait until profound anesthesia is reached (paralyzed vibrissae, no blinking, no limb movement, no withdrawal to painful stimuli).  
-3. 
+3. Place the rat in a supine position in your setup. Locate the anatomical landmark of the xiphoid appendix and do your fist cut orthogonal to it. 
+4. 
 
 
 
