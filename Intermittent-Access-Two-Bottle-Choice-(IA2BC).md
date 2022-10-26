@@ -19,7 +19,7 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 
 |Measures |
 |--------------------|
-|*Main intake of alcohol at 24hrs* Measurement of 24-hour alcohol intake with units of g/kg/24hrs|
+|**Main intake of alcohol**:  Measurement of 24-hour alcohol intake with units of g/kg/24hrs|
 |Heparin sodium 5,000 IU/ml |
 |Gadobutrol 1 mmol/mL (604.72 mg/mL)|
 |Distilled water|
