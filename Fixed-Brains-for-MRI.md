@@ -35,6 +35,14 @@
 |-------------|
 |Pentobarbital sodium 65 mg/ml|
 
+| Require lab equipment and materials|
+|-------------|
+|Analytical scale|
+|Digital scale|
+|Beaker or Erlenmeyer matraz of 1 lt (If your volume would be more than 1 lt, use a bigger beaker)|
+|1 Magnetic stirrer|
+
+
 # Solution preparation 
 
 4% Paraformaldehyde solution
@@ -115,7 +123,7 @@ Consider a margin of error of 50 ml per rat.
 
 ## Procedure
 
-1. Rodent are anesthetized with pentobarbital sodium 75 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats, because both dose and volume contribute to speed of death. 
+1. Rodent are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats, because both dose and volume contribute to speed of death. 
 2. 
 3. 
 
