@@ -6,14 +6,19 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 
 ## Materials 
 
-| Perfusion solution |
+| IA2BC model|
 |--------------------|
-|PBS 10X |
-|Heparin sodium 5,000 IU/ml|
-|Gadobutrol 1 mmol/mL (604.72 mg/mL)|
-|Distilled water|
 
-|Fixation solution|
+|Cane ethyl alcohol 96% (EtOH)|
+|Purified water from the biotherium of INB |
+|Laboratory wrapping film (Parafilm)|
+|21 G needle|
+|Digital scale|
+|Logbook |
+|Reversed light cycle room (8 am-8pm) |
+|Rat housing boxes |
+
+|Measures |
 |-----------------|
 |PBS 10X |
 |Heparin sodium 5,000 IU/ml |
@@ -26,4 +31,7 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 2. In P25 they are housed individually, since it is reported that social isolation increases alcohol consumption in IA2BC in rats (Weiner et al., 2013). Habituation to 2 bottles (Redkit 125 ml drinkers) with non-drip metal sprout also begins.
 3. The IA2BC paradigm begins at the age of 45 days (P45) and has a total duration of 45 days (6 weeks 3 days) where 20 sessions (EtOH sessions) of 24 hours are presented intermittently (Monday - Wednesday - Friday) with unlimited access to the choice of 2 bottles with a volume of 100 ml of 20% alcohol solution (96% v / v) and 100 ml of water.
 ![](https://user-images.githubusercontent.com/50848727/127403789-bdd2f18a-2005-4637-a7e6-34009d322969.jpeg)
+
+## References 
+
 
