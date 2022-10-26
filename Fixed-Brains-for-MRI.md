@@ -1,5 +1,5 @@
 
-### To provide better resolution and SNR and to avoid motion artefacts 
+### To provide better resolution and SNR and to avoid motion artifacts 
 
 *Adapted from Lerch, Sled & Henkelman., (2011) by [Ph.D. Student M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)*
 
@@ -37,13 +37,32 @@
 
 | Require lab equipment and materials|
 |-------------|
-|Analytical scale|
-|Digital scale|
-|Beaker or Erlenmeyer matraz of 1 lt (If your volume would be more than 1 lt, use a bigger beaker)|
+|Extractor hood|
+|Magnetic Stirrer hot plate|
 |1 Magnetic stirrer|
+|Analytical scale (for small weights < 1 gr)|
+|Digital scale (for weights > 1 grs|
+|3 Beaker or Erlenmeyer matraz of 1 lt (If your volume would be more than 1 lt, use a bigger beaker)|
+|Multiple glass storage containers with lids (Take into account your intended volume of every solution for consider the quantity of your storage containers)and for the fixation solution, use ambar glass containers if possible, if not, you could use something to cover like aluminium foil|
+|2 graduated cylinders|
+
+## It is a good practice to measure every volume separately (in differents graduated cylinders or syringes). Be sure to wash before use all the materials to avoid contamination.
 
 
 # Solution preparation 
+
+Perfusion solution
+-----------------------------
+
+>200 ml per rat (consider a margin of error of 50 ml per rat) 
+
+> PBS 10 X = (calculate the 10 % of the intended total volume in ml, that would be how many ml of PBS are needed) 
+> Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
+> Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)
+> + Distilled water = (The necessary volume to reach the final desired volume after the sum of the previous)
+
+> Use a beaker and a magnetic stirrer to make the solution, not heating needed. Storage in the refrigerator. Filter if needed. 
+
 
 4% Paraformaldehyde solution
 -----------------------------
@@ -69,7 +88,7 @@ PFA is a chemical highly toxic to skin and mucous membranes, be sure to use adeq
 Fixation solution
 -----------------------------
 
-First you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be the half of the fixation solution, then add your 4% of powder (calculated by the total of volume of the fixation solution)  in the half of water volume. 
+First, you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be half of the fixation solution, then add your 4% of powder (calculated by the total volume of the fixation solution)  in the half of the water volume. 
 
 > Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)  
 > Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
@@ -85,7 +104,7 @@ I need to prepare the fixation solution for 4 rats, then am gonna need 800 ml (2
 Total needed 800 ml
 
 To prepare PFA at 4% use 400 ml of water and (800 X 0.04%) 32 gr. of PFA powder. 
-This will be the half of the total amount needed. 
+This will be half of the total amount needed. 
 
 > Gadobutrol (ml) = [4microM (800 ml)] / (500 microM) = 6.4 ml  
 > 
@@ -97,10 +116,12 @@ This will be the half of the total amount needed.
 >   
 > 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
 
+***** It is ideal to use your fixation solution in the first 72 hrs because the solution will re-polymerize during storage it is best to use immediately or within a few days. Storage in a refrigerator (4 Centigrades) until use (Paraformaldehyde, Formadehyde and Formalin | Light Microscopy Core Facility, n.d.) ***** 
+
 
 Posfixation solution
 -----------------------------
-You'll need this solution to store your samples, so the amount of solution will depend on how much sample you have collected. 
+You'll need this solution to store your samples, so the amount of solution will depend on how many samples you have collected. 
 
 1. PBS 10X 
 2. Sodium azide 0.02%
@@ -131,6 +152,9 @@ Consider a margin of error of 50 ml per rat.
 
 # References 
 
-Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. (2011) ;711:349-61. http://doi.org/10.1007/978-1-61737-992-5_17. PMID: 21279611. 
+1. Lerch JP, Sled JG, Henkelman RM. MRI phenotyping of genetically altered mice. Methods Mol Biol. (2011) ;711:349-61. http://doi.org/10.1007/978-1-61737-992-5_17. PMID: 21279611. 
 
-Zatroch, K.K., Knight, C.G., Reimer, J.N. et al. Refinement of intraperitoneal injection of sodium pentobarbital for euthanasia in laboratory rats (Rattus norvegicus). BMC Vet Res 13, 60 (2016). https://doi.org/10.1186/s12917-017-0982-y
+2. Paraformaldehyde, Formadehyde and Formalin | Light Microscopy Core Facility. (n.d.). Retrieved October 26, 2022, from https://microscopy.duke.edu/guides/paraformaldehyde-formaldehyde-formalin
+
+3. Zatroch, K.K., Knight, C.G., Reimer, J.N. et al. Refinement of intraperitoneal injection of sodium pentobarbital for euthanasia in laboratory rats (Rattus norvegicus). BMC Vet Res 13, 60 (2016). https://doi.org/10.1186/s12917-017-0982-y
+
