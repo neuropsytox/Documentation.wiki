@@ -46,7 +46,7 @@
 |Multiple glass storage containers with lids (Take into account your intended volume of every solution for consider the quantity of your storage containers)and for the fixation solution, use amber glass containers if possible, if not, you could use something to cover like aluminum foil|
 |2 graduated cylinders|
 
-# It is a good practice to measure every volume separately (in different graduated cylinders or syringes). Be sure to wash before using all the materials to avoid contamination.
+### It is a good practice to measure every volume separately (in different graduated cylinders or syringes). Be sure to wash before using all the materials to avoid contamination.
 
 
 ## Solution preparation 
@@ -142,7 +142,7 @@ Consider a margin of error of 50 ml per rat.
 Storage in a container with a lid in the refrigerator. Avoid contact with eyes and mucous when manage. 
 
 ---
-###Transcardiac perfusion
+# Transcardiac perfusion
 
 ## Procedure
 
