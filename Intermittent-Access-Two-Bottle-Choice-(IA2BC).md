@@ -8,7 +8,6 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 
 | IA2BC model|
 |--------------------|
-
 |Cane ethyl alcohol 96% (EtOH)|
 |Purified water from the biotherium of INB |
 |Laboratory wrapping film (Parafilm)|
