@@ -8,17 +8,16 @@ The procedure of intermittent access pilots to two bottles at the concentrations
 
 | IA2BC model|
 |--------------------|
-|Cane ethyl alcohol 96% (EtOH)|
-|Purified water from the biotherium of INB |
-|Laboratory wrapping film (Parafilm)|
-|21 G needle|
-|Digital scale|
-|Logbook |
-|Reversed light cycle room (8 am-8pm) |
-|Rat housing boxes |
+|1- Cane ethyl alcohol 96% (EtOH)|
+|2- Purified water from the biotherium of INB |
+|3- Laboratory wrapping film (Parafilm)|
+|4- 21 G needle|
+|5- Digital scale|
+|6- Logbook |
+|7- Reversed light cycle room (8 am-8pm) |
+|8- Rat housing boxes |
 
 |Measures |
-|-----------------|
 |-----|------|
 |PBS 10X |
 |Heparin sodium 5,000 IU/ml |
