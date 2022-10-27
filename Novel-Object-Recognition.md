@@ -16,7 +16,7 @@ It is a 2 days trial, day 1 consists of a 5-minute habituation in a box of  65 Ã
 
 This test assesses the ability to discriminate a new object over a familiar object. For which the discrimination ratio (discrimination ratio) was extracted with the following formula: 
 
-$$Discrimination\ratio = {Recognition time of the novel object \over Recognition time of the novel object + Recognition time of the familiar object }$$
+$$Discrimination\n ratio = {Recognition time of the novel object \over Recognition time of the novel object + Recognition time of the familiar object }$$
 
 
 
