@@ -1,0 +1,15 @@
+The elevated plus maze test (EPM) is performed at 2 points (T1, T2) for the rats in the general experimental outline protocol of IA2BC, and at 3 points for those that were in a treatment group (as electrical stimulation). 
+
+##T1 EPM 
+Corresponds to the assessment prior to alcohol exposure. 
+
+##T2 EPM 
+This corresponds to the time when alcohol abstinence is initiated, which is the recovery time for the treatment group.
+
+The intention to apply LEC two to three times is based on the proposal that can provide data on the effects on spatial learning and memory, as well as anxiety and impulsivity in the subjects assessed (Bahi A., 2013). The memory assessment is performed by obtaining a parameter known as transfer latency, which is obtained by quantifying the time it takes the rodent to move from open arms to closed arms. 
+
+$$Transfer.latency(sec) = {Time.in.open.arms(sec) \over Time.in.closed.arms(sec)}$$
+
+References 
+
+Bahi, A. (2013). Individual differences in elevated plus-maze exploration predicted higher ethanol consumption and preference in outbred mice. Pharmacology Biochemistry and Behavior, 105, 83-88.
