@@ -10,7 +10,7 @@ It is a 2 days trial, day 1 consists of a 5-minute habituation in a box of  65 Ã
 3. Place the rat in the middle of the jar's positions, orthogonal to them, facing the box wall. 
 2. A 3-minute free exploration period is allowed (Object recognition period) 
 3. Clean the objects with an alcohol solution at 70%, try not to touch other parts of the box that is in contact with the rat. 
-4. Exchange the jar for another object with the same materials and similar dimensions, but with a different shape, such as a light bulb (Tress et al., 2012).
+4. Exchange the jar for another object constructed with the same materials and similar dimensions, but with a different shape, such as a light bulb (Tress et al., 2012).
 5. Place the rat again in the middle of the box, between the two objects' positions, facing the box wall. 
 6. A 3-minute free exploration period is allowed again (Novel object recognition time). 
 
