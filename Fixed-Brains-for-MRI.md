@@ -162,7 +162,10 @@ Be careful handling the rats, and protect always your hands. Ask for help if nee
 1. Rodents are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats because both dose and volume contribute to the speed of death. 
 2. Wait until profound anesthesia is reached (paralyzed vibrissae, no blinking, no limb movement, no withdrawal to painful stimuli).  
 3. Place the rat in a supine position in your setup. Locate the anatomical landmark of the xiphoid appendix and do your fist cut orthogonal to it. 
-4. 
+4. Continued the cut lateral until reached the anterior axillary line. 
+5. The continued orthogonal in a cefalic direction until reached a imaginary line between bilateral the 3th ribs.
+6. 
+
 
 
 
