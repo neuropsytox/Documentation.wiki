@@ -10,6 +10,10 @@ The intention to apply LEC two to three times is based on the proposal that can 
 
 $$Transfer.latency(sec) = {Time.in.open.arms(sec) \over Time.in.closed.arms(sec)}$$
 
+> 
+![](https://user-images.githubusercontent.com/50848727/198505234-e401a88b-8ee8-420b-b8b5-51fd196056cc.png)
+
+
 References 
 
 Bahi, A. (2013). Individual differences in elevated plus-maze exploration predicted higher ethanol consumption and preference in outbred mice. Pharmacology Biochemistry and Behavior, 105, 83-88.
