@@ -19,6 +19,8 @@ This test assesses the ability to discriminate a new object over a familiar obje
  <span>$$</span>Discrimination.ratio = {Recognition.time.to.novel.object \over Recognition.time.to.novel.object + Recognition.time.to.familiar.object }$$
 
 
+![](https://user-images.githubusercontent.com/50848727/198505311-3acb9a81-c0fc-4301-b7b8-1b38e176b219.png)
+
 
 References 
 
