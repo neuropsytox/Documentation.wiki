@@ -32,5 +32,8 @@ Procedimiento
 
 NC: No condicionamiento; N: Condicionamiento.
 
+> With the help of stainless steel clamps with welded wires, every bottle is placed in its corresponding chamber. 
+![](https://user-images.githubusercontent.com/50848727/198505681-d324cab5-ee7d-443b-8973-3e64520e38b0.png)
+
 Nota: Al analizarse los datos, el tiempo debe de estar en segundos. Posteriormente realizar estadístico. 
 https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1369-1600.2007.00070.x
