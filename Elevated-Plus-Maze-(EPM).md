@@ -8,7 +8,7 @@ This corresponds to the time when alcohol abstinence is initiated, which is the 
 
 The intention to apply LEC two to three times is based on the proposal that can provide data on the effects on spatial learning and memory, as well as anxiety and impulsivity in the subjects assessed (Bahi A., 2013). The memory assessment is performed by obtaining a parameter known as transfer latency, which is obtained by quantifying the time it takes the rodent to move from open arms to closed arms. 
 
-$$Transfer.latency(sec) = {Time.in.open.arms(sec) \over Time.in.closed.arms(sec)}$$
+$$\text{Transfer latency} = {\text{Time in open arms(sec)} \over \text{Time in closed arms(sec)}}$$
 
 > 
 ![](https://user-images.githubusercontent.com/50848727/198505234-e401a88b-8ee8-420b-b8b5-51fd196056cc.png)
