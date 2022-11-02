@@ -56,10 +56,13 @@ Perfusion solution
 
 >200 ml per rat (consider a margin of error of 50 ml per rat) 
 
-> PBS 10 X = (calculate the 10 % of the intended total volume in ml, that would be how many ml of PBS are needed) 
-> Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
-> Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)
-> + Distilled water = (The necessary volume to reach the final desired volume after the sum of the previous)
+$$\text{PBS 10X}= \text{(Calculate the 10`\%` of the intended total volume in ml, that would be how many ml of PBS are needed)}$$
+
+$$\text{Heparin (ml)}= {10\times\text{Total solution volume (ml)}\over 5000\text{(UI/ml)}}$$
+
+$$\text{Gadobutrol (ml)}= {4\mu M\times\text{Total solution volume (ml)}\over 500\mu M}$$
+
+$$\text{+ Distilled water = (The necessary volume to reach the final desired volume after the sum of the previous)}$$
 
 Use a beaker and a magnetic stirrer to make the solution, no heating is needed. Storage in the refrigerator in a storage container with a lid. Filter if needed. 
 
@@ -69,7 +72,7 @@ Use a beaker and a magnetic stirrer to make the solution, no heating is needed. 
 
 1. Weigh the PFA powder first. To find out how much, you must obtain what is the 4% of your total liquid. 
 
-> PFA 4% = (1000 ml)(0.04) 
+$${\text{PFA 4`\%`}= \text {1000 ml}\times 0.04}$$
 
 2. Add the PFA to distilled water. Under the extraction hood, stir gently on a heating block at ~57° C. Add a lentil of Sodium hydroxide. Stir until the paraformaldehyde is dissolved. You must obtain a clear solution (water clear). 
 
@@ -89,12 +92,13 @@ Fixation solution
 -----------------------------
 
 First, you must consider the concentration of your PFA 4% solution. If it was intended to be prepared to the fixation solution, your PFA solution must be half of the fixation solution, then add your 4% of powder (calculated by the total volume of the fixation solution) in half of the water volume. 
+  
+$$\text{Gadobutrol (ml)}= {4\mu M\times\text{Total solution volume (ml)}\over 500\mu M}$$
 
-> Gadobutrol (ml) = [4microM (Total solution volume (ml))] / (500 microM)  
-> Heparin (ml) = [10 (Total solution volume (ml))] / (5000 UI/ml) 
->
-> PBS 10X 
->
+$$\text{Heparin (ml)}= {10\times\text{Total solution volume (ml)}\over 5000\text{(UI/ml)}}$$
+
+$$\text{PBS 10X}= \text{(Calculate the 10`\%` of the intended total volume in ml, that would be how many ml of PBS are needed)}$$
+
 > Total amount of the solution = (4% Paraformaldehyde solution volume) +  Gadobutrol volume + Heparin volume + PBS 10X volume + With Distilled water go to the total amount of solution that you want.  
 
 **Example:** 
@@ -106,15 +110,15 @@ Total needed 800 ml
 To prepare PFA at 4% use 400 ml of water and (800 X 0.04%) 32 gr. of PFA powder. 
 This will be half of the total amount needed. 
 
-> Gadobutrol (ml) = [4microM (800 ml)] / (500 microM) = 6.4 ml  
-> 
-> Heparin (ml) = [10 (800 ml)] / (5000 UI/ml) =  1.6 ml 
->
-> PBS 10X  = 80 ml 
->
-> 6.4 ml Gadobutrol + 1.6 ml Heparin + 80 ml PBS = 88 ml to 400 ml, add 320 ml of distilled water. 
->   
-> 400 ml PFA 8% + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution 
+$$\text{Gadobutrol (ml)}= {4\mu M\times\text{800 (ml)}\over 500\mu M} = \text {6.4 ml}$$
+
+$$\text{Heparin (ml)}= {10\times\text{800 (ml)}\over 5000\text{(UI/ml)}}= \text {1.6 ml}$$
+
+$$\text {PBS 10X}  = \text {80 ml} $$
+
+$$ \text{6.4 ml Gadobutrol + 1.6 ml Heparin + 80 ml PBS = 88 ml to 400 ml, add 320 ml of distilled water}$$ 
+ 
+$$ \text{400 ml PFA 8`\%` + 400 ml solution (gado + hep + PBS + water) = 800 ml fixation solution}$$
 
 ***** It is ideal to use your fixation solution in the first 72 hrs because the solution will re-polymerize during storage it is best to use it immediately or within a few days. Storage in a refrigerator (4 Centigrades) until use (Paraformaldehyde, Formaldehyde, and Formalin | Light Microscopy Core Facility, n.d.) ***** 
 
@@ -129,20 +133,20 @@ You'll need this solution to store your samples, so the amount of solution will 
 
 Hypothetically if you are interested in preparing 200 ml of this solution, follow the next: 
 
-> PBS 10X = 20 ml
+$$ \text{PBS 10X = 20 ml}$$
 
-> Sodium azide = 0.04 gr  
+$$\text{Sodium azide = 0.04 gr}$$
 
-> Gadobutrol = 1.6 ml  
+$$\text{Gadobutrol = 1.6 ml}$$
 
-> + Distilled water = 178.36 ml 
+$$\text{+ Distilled water = 178.36 ml}$$ 
 
 Consider a margin of error of 50 ml per rat.
 
 Storage in a container with a lid in the refrigerator. Avoid contact with eyes and mucous when manage. 
 
 ---
-# Transcardiac perfusion
+# Transcardial perfusion
 
 |Materials|
 |---------|
@@ -154,20 +158,43 @@ Storage in a container with a lid in the refrigerator. Avoid contact with eyes a
 |Tissue scissors|
 |Two hemostatic forceps|
 |Curette|
+|Timer|
+| Masking tape or micropore|
+
+## Perfusion pump configuration 
+
+To preserve the integrity of the blood vessels, the strength and speed of the solution must be controlled.  It is necessary to program the flow rate of 200 ml in 20 minutes, i.e. 10 ml per minute. Be sure to make this programation with your setup ready. 
 
 ## Procedure
 
-Be careful handling the rats, and protect always your hands. Ask for help if needed. If you notice that the rat is uneasy, you may want to give'em time to calm down. It will facilitate the anesthesia induction effect. 
+Be careful handling the rats, and protect always your hands. Ask for help if needed. If you notice the rat is uneasy, you may want to give'em time to calm down. It will facilitate the anesthesia induction effect. 
 
 1. Rodents are anesthetized with pentobarbital sodium 65 mg/ml via intraperitoneal injection. According to Zatroch et al., (2017) a dose of 800 mg/kg is the most effective method for Sprague-Dawley rats because both dose and volume contribute to the speed of death. 
 2. Wait until profound anesthesia is reached (paralyzed vibrissae, no blinking, no limb movement, no withdrawal to painful stimuli).  
 3. Place the rat in a supine position in your setup. Locate the anatomical landmark of the xiphoid appendix and do your fist cut orthogonal to it. 
-4. Continued the cut lateral until reached the anterior axillary line. 
-5. The continued orthogonal in a cefalic direction until reached a imaginary line between bilateral the 3th ribs.
-6. 
-
+5. With the help of the hemostatic forceps take the xiphoid. 
+4. Continued the cut lateral until reached the anterior axillary line (be careful when puncturing the lungs, make sure that the tips of the scissors are always pointing in the direction of the ribs you are cutting). 
+5. The continued orthogonal in a cephalic direction until reached an imaginary line between bilateral the 3rd ribs.
+6. Expose the thoracic cavity by pulling the hemostatic forceps in the direction of the head. Leave them on the sides of the head. 
+7. Use the dissection forceps to grab the heart (carefully but surely) with your left hand, and with your right hand grab the needle by the base (remember always look out for your hands). Localize the apex of the heart and punction there until you see the needle goes for 1 cm approximately (this is for rats, for mice it might be lesser). 
+8. Free your left hand to take the base of the needle with that hand, and now with your right hand secure the needle position with the help of masking tape or micropore. 
+9. Turn on the perfusion pump (check that the configuration is preserved and that the direction of the flow is correct (pump-body)) 
+10. Start the timer, 200 ml of the perfusion solution should flow in 20 min and 200 ml of the fixation solution in 20 min.
+11. Make the necessary adjustments to allow for cleaning, you could reposition the rat, and widen the lateral cut of the ribs to allow fluid to flow and reach the thoracic cavity.  It is of utmost importance that you have good visibility of what is going on so that you can correct it in case of any inconvenience. 
 
 ![](https://user-images.githubusercontent.com/50848727/198507116-e3a9ca7d-8048-40e8-ad38-a2342bca3a52.png)
+
+**If you accidentally puncture an organ or the heart in a different place than intended. You could use your other hemostatic forceps and place them just above where you see the injury. The weight of the forceps may help close the wound. **
+
+## Skulls 
+
+To separate the head from the body, use a guillotine or garden shears. 
+
+Avoid using the materials for something for which they are not intended (e.g., scissors to dislocate or cut bones). 
+
+Use the curettage to remove the skin and the cartilaginous tip of the nose. Use the fine scissors to remove the lower jaw and ears. 
+
+**The skulls should remain in the fixation solution for 12 hours and then be transferred to the postfixation solution, where they should remain for at least 2 weeks, as reported by [Ph.D.M.Sc Luis Angel Trujillo Villarreal ](https://www.researchgate.net/profile/Luis-Trujillo-Villarreal)**
 
 
 # References 
