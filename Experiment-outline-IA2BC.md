@@ -58,3 +58,12 @@ Proper management of the rats decreases the presence of unexpected variables. It
 **How to handle rats?**
 
 Take them by placing your hand around their thorax under the armpits, if you are performing habituation and therefore need to handle them for a few minutes, remember to offer them a surface where they can put their 4 paws. When the rat is very young or unfamiliar, gently hold its tail to prevent it from jumping or running.
+
+# Ex-VIVO 
+
+| Time |     |
+| ----------- | -------- |
+| T6 | [Fixed brain](https://github.com/psilantrolab/Documentation/wiki/Fixed-Brains-for-MRI) |
+| T6 | MRI ExVivo |
+| T6 | Immunofluorescence | 
+
