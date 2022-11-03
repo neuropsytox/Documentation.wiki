@@ -18,6 +18,7 @@ This test assesses the ability to discriminate a new object over a familiar obje
 
 $$\text{Discrimination ratio} = {\text{Recognition time to novel object (sec)} \over \text{Recognition time to novel object (sec) + Recognition time to familiar object (sec)}}$$
 
+> *It is very important to remember that the rat cannot start the test facing one of the objects, but must be placed between the two objects, facing the wall of the box. The way to take the rat under its armpits, surrounding its thorax and part of its belly, makes it easier to place it in this way.*
 
 ![](https://user-images.githubusercontent.com/50848727/198505311-3acb9a81-c0fc-4301-b7b8-1b38e176b219.png)
 
