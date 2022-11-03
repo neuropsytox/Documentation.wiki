@@ -63,7 +63,7 @@ Take them by placing your hand around their thorax under the armpits, if you are
 
 | Time |     |
 | ----------- | -------- |
-| T6 | [Fixed brain](https://github.com/psilantrolab/Documentation/wiki/Fixed-Brains-for-MRI) |
+| T6 | [Fixed brains for MRI](https://github.com/psilantrolab/Documentation/wiki/Fixed-Brains-for-MRI) |
 | T6 | MRI ExVivo |
 | T6 | Immunofluorescence | 
 
