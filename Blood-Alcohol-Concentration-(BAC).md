@@ -29,8 +29,10 @@ Remember that you can rearrange the rat or its tail as many times as necessary s
 10. Refill as many times as necessary, without removing the needle. It is recommended only two puncture attempts are to avoid further discomfort.
 10. 400 mL is sufficient for analysis. 
 
-> Figure from Hatakeyama, S., Yamamoto, H., & Ohyama, C. (2010)
+> Figure from Hatakeyama, S., Yamamoto, H., & Ohyama, C. (2010), it is not necessary to modify the needle as seen in the figure.  
 ![](https://user-images.githubusercontent.com/50848727/199653676-96092dcf-3514-442f-95b1-1b8a26869bb9.jpg)
+
+# Ethanol kit assay
 
 ## References 
 
