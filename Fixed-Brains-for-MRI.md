@@ -182,7 +182,9 @@ Be careful handling the rats, and protect always your hands. Ask for help if nee
 10. Start the timer, 200 ml of the perfusion solution should flow in 20 min and 200 ml of the fixation solution in 20 min.
 11. Make the necessary adjustments to allow for cleaning, you could reposition the rat, and widen the lateral cut of the ribs to allow fluid to flow and reach the thoracic cavity.  It is of utmost importance that you have good visibility of what is going on so that you can correct it in case of any inconvenience. 
 
-![](https://user-images.githubusercontent.com/50848727/198507116-e3a9ca7d-8048-40e8-ad38-a2342bca3a52.png)
+> *In this figure the rat is in the supine position and the anatomical landmarks are seen. It also shows where the heart is, and the ways in which the needle should penetrate the myocardium (the marked lines are the possible permissible ways of approaching the left ventricle)*
+
+![Transcardial function by Alejandra Lopez-Castro](https://user-images.githubusercontent.com/50848727/199628494-c4270e8a-043c-43bf-8a87-9b1d368b044a.png)
 
 **If you accidentally puncture an organ or the heart in a different place than intended. You could use your other hemostatic forceps and place them just above where you see the injury. The weight of the forceps may help close the wound. **
 
