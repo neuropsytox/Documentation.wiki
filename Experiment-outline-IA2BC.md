@@ -1,5 +1,6 @@
 Extract from thesis [MD. MSc Alejandra Lopez-Castro](https://tesiunam.dgb.unam.mx:443/F/UNU3ERNMEN6ADB4TTHQTDVNH2Y9Y26UYF9P8JDJNDEFI9CNCRJ-05882?func=service&doc_library=TES01&doc_number=000812813&line_number=0001&func_code=WEB-FULL&service_type=MEDIA%22)
 
+```
 Models with other animal species to study substance use disorders, such as alcohol, base their validity on the fact that they share neurochemical and neuroanatomical substrates present in humans.  One of the evidence of the study in other species are the pharmacological therapeutic interventions for alcohol use disorder, whose findings were transferred to the human medical clinic (Spanagel, R. 2017).  Lester and Freed (1973) and later McBride and Li (1998) propose criteria for considering a model of chronic alcohol use in other non-human species, and they are as follows:
 
 1. Oral self-administration of alcohol under free-choice conditions.
@@ -11,6 +12,7 @@ Models with other animal species to study substance use disorders, such as alcoh
 7. After chronic use followed by a prolonged state of deprivation, behaviors associated with relapse will be exhibited.
 
 In the proposals for models that can meet the above criteria, several interventions have been designed, one of the biggest challenges being to mimic the transition from low, moderate to excessive and chronic consumption (Carnicella, Ron and Barak., 2014). Likewise the proposal by Koob, G., (2016) describes alcohol abuse as a closed cycle of intoxication, withdrawal, craving and relapse. Alcohol intake procedures developed during the 1970s (Wayner et al., 1972; Wise, 1973) showed that repeated cycles of choice of alcohol consumption and a period of abstinence lead to escalation of alcohol consumption. In relation to meeting the criteria, free and cyclic drinking allows the fulfillment of criteria1, 4, 5, 6. (2008) and Carnicella et al. (2009) found that the consumption of rats in the first thirty minutes of alcohol exposure manifested in a blood concentration of > 80 mg%, which corresponds to the National Institute on Alcohol Abuse and Alcoholism (NIAAA) criteria for acute intoxication or binge drinking, fulfilling criterion 2.
+```
 
 > Experiment outline
 ![](https://user-images.githubusercontent.com/50848727/199648877-f17e5b26-0d3d-48f9-82c9-976092f345ee.png)
