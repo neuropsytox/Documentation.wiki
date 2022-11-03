@@ -10,7 +10,7 @@ The intention to apply LEC two to three times is based on the proposal that can 
 
 $$\text{Transfer latency} = {\text{Time in open arms(sec)} \over \text{Time in closed arms(sec)}}$$
 
-> 
+> *It is of utmost importance to remember that the rat cannot start the test facing the closed arms, it must be placed between the intersection of the arms facing an open arm. Taking the rat under its armpits and surrounding its thorax and part of its stomach makes it easier to place it in the intended way.*
 ![](https://user-images.githubusercontent.com/50848727/198505234-e401a88b-8ee8-420b-b8b5-51fd196056cc.png)
 
 
