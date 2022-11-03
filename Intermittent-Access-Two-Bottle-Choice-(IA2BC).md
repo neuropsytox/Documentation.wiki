@@ -1,6 +1,6 @@
 > Psilantrolab protocol adapted from [Simms et al., (2008)](https://onlinelibrary.wiley.com/doi/10.1111/j.1530-0277.2008.00753.x)
 
-The procedure of intermittent access pilots to two bottles at 20% of alcohol in Wistar rats is briefly described below. 
+The procedure of intermittent access two bottles choice at 20% of alcohol in Wistar rats is briefly described below. 
 
 ## IA2BC model
 
