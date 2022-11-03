@@ -1,8 +1,8 @@
 
 
 
-Alcohol intake
-T1  IA2BC (P45 - P90)
+| Alcohol intake |
+| T1  IA2BC (P45 - P90) |
 T2 - Abstinence (P91 - P110) 
 T3 - Relapse (ADE) (P111 - P145/155)
 T4 - ExVivo
