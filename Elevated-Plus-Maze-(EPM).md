@@ -11,13 +11,13 @@ The elevated plus maze test (EPM) is performed at 2 points (T1, T2) for the rats
 3. Place the rat in the center of the maze, facing an open arm
 4. Put the timer, the test lasts for 5 min
 
-##T1 EPM 
-Corresponds to the assessment prior to alcohol exposure. 
+| Time | EPM |
+|------|---- |
+| T1 | Corresponds to the assessment prior to alcohol exposure |
+| T2 | This corresponds to the time when alcohol abstinence is initiated, which is the recovery time for the treatment group |
 
-##T2 EPM 
-This corresponds to the time when alcohol abstinence is initiated, which is the recovery time for the treatment group.
 
-The intention to apply LEC two to three times is based on the proposal that can provide data on the effects on spatial learning and memory, as well as anxiety and impulsivity in the subjects assessed (Bahi A., 2013). The memory assessment is performed by obtaining a parameter known as transfer latency, which is obtained by quantifying the time it takes the rodent to move from open arms to closed arms. 
+>> The intention to apply LEC two to three times is based on the proposal that can provide data on the effects on spatial learning and memory, as well as anxiety and impulsivity in the subjects assessed (Bahi A., 2013). The memory assessment is performed by obtaining a parameter known as transfer latency, which is obtained by quantifying the time it takes the rodent to move from open arms to closed arms. 
 
 $$\text{Transfer latency} = {\text{Time in open arms(sec)} \over \text{Time in closed arms(sec)}}$$
 
