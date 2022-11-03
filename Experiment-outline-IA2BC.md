@@ -20,3 +20,9 @@ T3 - T5(P145\155)
 BAC 
 T1 - P60, P90 
 T3 - P140
+
+Proper management of the rats decreases the presence of unexpected variables. It is important to remember that rats are living beings whose care and training depends on the experimenter. 
+
+How to handle rats? 
+
+Take them by placing your hand around their thorax under the armpits, if you are performing habituation and therefore need to handle them for a few minutes, remember to offer them a surface where they can put their 4 paws. When the rat is very young or unfamiliar, gently hold its tail to prevent it from jumping or running.
