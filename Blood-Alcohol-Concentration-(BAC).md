@@ -1,5 +1,16 @@
 Blood serum samples are collected at P60, P90 and P140 
 
+| Blood serum extraction|
+|--------------------|
+| Butterfly catheter | 
+| Heparin 1:10 solution | 
+| Microteiner S | 
+| Hot cushion | 
+| Rat inmovilizer | 
+| Masking tape | 
+| Water | 
+| Electrical water heater| 
+
 Before starting the procedure, remember that when changing the housing room, the rats need 1 hour to get used to the new location (it is important to take this into account if you are interested in controlling the stress and novelty factor).
 
 1. A 1:10 heparin solution is prepared to heparinize the butterfly catheters. 
