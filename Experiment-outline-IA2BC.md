@@ -1,7 +1,11 @@
 Extract from thesis [MD. MSc Alejandra Lopez-Castro](https://tesiunam.dgb.unam.mx:443/F/UNU3ERNMEN6ADB4TTHQTDVNH2Y9Y26UYF9P8JDJNDEFI9CNCRJ-05882?func=service&doc_library=TES01&doc_number=000812813&line_number=0001&func_code=WEB-FULL&service_type=MEDIA%22)
 
 ```
-Models with other animal species to study substance use disorders, such as alcohol, base their validity on the fact that they share neurochemical and neuroanatomical substrates present in humans.  One of the evidence of the study in other species are the pharmacological therapeutic interventions for alcohol use disorder, whose findings were transferred to the human medical clinic (Spanagel, R. 2017).  Lester and Freed (1973) and later McBride and Li (1998) propose criteria for considering a model of chronic alcohol use in other non-human species, and they are as follows:
+Models with other animal species to study substance use disorders, such as alcohol, base their validity on the fact that 
+they share neurochemical and neuroanatomical substrates present in humans.  One of the evidence of the study in other species 
+are the pharmacological therapeutic interventions for alcohol use disorder, whose findings were transferred to the human medical 
+clinic (Spanagel, R. 2017).  Lester and Freed (1973) and later McBride and Li (1998) propose criteria for considering a model of 
+chronic alcohol use in other non-human species, and they are as follows:
 
 1. Oral self-administration of alcohol under free-choice conditions.
 2. The amount of alcohol consumed should lead to pharmacologically relevant blood alcohol concentrations (BAC).
