@@ -4,17 +4,18 @@ Blood serum samples are collected at P60, P90 and P140
 |--------------------|
 | Butterfly catheter | 
 | Heparin 1:10 solution | 
-| Microteiner S | 
-| Hot cushion | 
+| Microtainer SST| 
+| Heated cushion | 
 | Rat inmovilizer | 
 | Masking tape | 
 | Water | 
 | Electrical water heater| 
+| Alcohol and cotton |
 
 Before starting the procedure, remember that when changing the housing room, the rats need 1 hour to get used to the new location (it is important to take this into account if you are interested in controlling the stress and novelty factor).
 
 1. A 1:10 heparin solution is prepared to heparinize the butterfly catheters. 
-2. The immobilized patient is placed on the heated cushion to facilitate vasodilatation. 
+2. The immobilized rat is placed on the heated cushion to facilitate vasodilatation. 
 3. Heat water to 36ºC if necessary to facilitate vasodilation. Place it in a container that allows the rat's tail to be inserted. 
 4. Place the rat in the restraint and secure it. 
 5. Take the distal third of the rat's tail and make sure to identify the vessels, if you are able to do so with the naked eye it means that adequate vasodilation has been achieved. 
