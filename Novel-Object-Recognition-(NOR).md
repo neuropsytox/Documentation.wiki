@@ -2,6 +2,13 @@ The test is performed during the T2 withdrawal time of the IA2BC protocol.
 
 It is a 2 days trial, day 1 consists of a 5-minute habituation in a box of  65 × 45 × 65 cm. Day two is the test day that has 2 times.
 
+| Materials |
+|------- |
+| NOR box (65x45x65 cm)|
+| 70% alcohol solution |
+| Two objects with the same characteristics (preferably made of glass and metal)|
+| One object with the same characteristics as the previous |
+
 ## Day 1 (Habituation to the box) 
 1. 5 minutes of free exploration of the box (without the objects) is allowed. 
 
@@ -14,7 +21,7 @@ It is a 2 days trial, day 1 consists of a 5-minute habituation in a box of  65 �
 5. Place the rat again in the middle of the box, between the two objects' positions, facing the box wall. 
 6. A 3-minute free exploration period is allowed again (Novel object recognition time). 
 
-This test assesses the ability to discriminate a new object over a familiar object. For which the discrimination ratio (discrimination ratio) was extracted with the following formula: 
+>This test assesses the ability to discriminate a new object over a familiar object. For which the discrimination ratio (discrimination ratio) was extracted with the following formula: 
 
 $$\text{Discrimination ratio} = {\text{Recognition time to novel object (sec)} \over \text{Recognition time to novel object (sec) + Recognition time to familiar object (sec)}}$$
 
