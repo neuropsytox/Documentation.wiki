@@ -1,5 +1,16 @@
 The elevated plus maze test (EPM) is performed at 2 points (T1, T2) for the rats in the general experimental outline protocol of IA2BC, and at 3 points for those that were in a treatment group (as electrical stimulation). 
 
+| Materials  | 
+| ------------- | 
+| Elevated Plus Maze  | 
+| 70% Alcohol solution |
+| Paper towels | 
+
+1. Place the EPM in the middle of the tested room
+2. Clean the maze with the alcohol solution 
+3. Place the rat in the center of the maze, facing an open arm
+4. Put the timer, the test lasts for 5 min
+
 ##T1 EPM 
 Corresponds to the assessment prior to alcohol exposure. 
 
