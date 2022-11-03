@@ -8,10 +8,18 @@ Models with other animal species to study substance use disorders, such as alcoh
 3. Alcohol should be positively reinforced so that the animal will work to access it.
 4. It should be self-administered so that its pharmacological effects are postponed.
 5. Chronic consumption leads to metabolic and functional tolerance.
-6. After withdrawal of the substance physical signs of withdrawal will appear.
+6. After the withdrawal of the substance physical signs of withdrawal will appear.
 7. After chronic use followed by a prolonged state of deprivation, behaviors associated with relapse will be exhibited.
 
-In the proposals for models that can meet the above criteria, several interventions have been designed, one of the biggest challenges being to mimic the transition from low, moderate to excessive and chronic consumption (Carnicella, Ron and Barak., 2014). Likewise the proposal by Koob, G., (2016) describes alcohol abuse as a closed cycle of intoxication, withdrawal, craving and relapse. Alcohol intake procedures developed during the 1970s (Wayner et al., 1972; Wise, 1973) showed that repeated cycles of choice of alcohol consumption and a period of abstinence lead to escalation of alcohol consumption. In relation to meeting the criteria, free and cyclic drinking allows the fulfillment of criteria1, 4, 5, 6. (2008) and Carnicella et al. (2009) found that the consumption of rats in the first thirty minutes of alcohol exposure manifested in a blood concentration of > 80 mg%, which corresponds to the National Institute on Alcohol Abuse and Alcoholism (NIAAA) criteria for acute intoxication or binge drinking, fulfilling criterion 2.
+In the proposals for models that can meet the above criteria, several interventions have been designed, 
+one of the biggest challenges being to mimic the transition from low, moderate to excessive and chronic consumption 
+(Carnicella, Ron and Barak., 2014). Likewise the proposal by Koob, G., (2016) describes alcohol abuse as a closed cycle of 
+intoxication, withdrawal, craving and relapse. Alcohol intake procedures developed during the 1970s (Wayner et al., 1972; Wise, 1973) 
+showed that repeated cycles of choice of alcohol consumption and a period of abstinence lead to escalation of alcohol consumption. 
+In relation to meeting the criteria, free and cyclic drinking allows the fulfillment of criteria1, 4, 5, 6. (2008) and Carnicella et al. (2009) 
+found that the consumption of rats in the first thirty minutes of alcohol exposure manifested in a blood concentration of > 80 mg%, 
+which corresponds to the National Institute on Alcohol Abuse and Alcoholism (NIAAA) criteria for acute intoxication or binge drinking, 
+fulfilling criterion 2.
 ```
 
 > Experiment outline
