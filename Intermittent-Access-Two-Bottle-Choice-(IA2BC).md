@@ -52,7 +52,7 @@ The procedure of intermittent access two bottles choice at 20% of alcohol in Wis
 7. Obtain the other required metrics, such as rat weight and food. Check for missing food or poorly closed bottles. 
 
 >
-## Try not to change the conditions of the rats, the same two or four bottles (pair available for a change) with which they were habituated on P35 should remain until P155, including abstinence. Also, avoid using perfumes or making excessive noise in their housing rooms. Also, avoid exposing them to light cycle changes. 
+## Try not to change the conditions of the rats, the same two or four bottles (pair available for a change) with which they were habituated on P35 should remain until P155, including abstinence. Also, avoid using perfumes or making excessive noise in their housing rooms. Additionally, avoid exposing them to light cycle changes. 
 
 ## References 
 
