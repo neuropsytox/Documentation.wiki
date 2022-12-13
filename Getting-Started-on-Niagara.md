@@ -32,6 +32,14 @@ On your **local machine**, run:
 rsync -avz username@niagara.computecanada.ca:/path/to/files/on/remote /path/to/save/files/on/local
 ```
 
+### Don't forget to touch your files
+
+```shell
+find . -type f -exec touch {} +
+```
+
+
+###  Supplementary material
 
 [Advanced_Linux_command-line_interface.pdf](https://github.com/psilantrolab/Documentation/files/10220932/Advanced_Linux_command-line_interface.pdf)
 [Bash-Beginners-Guide.pdf](https://github.com/psilantrolab/Documentation/files/10220933/Bash-Beginners-Guide.pdf)
