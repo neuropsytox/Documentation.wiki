@@ -41,5 +41,6 @@ find . -type f -exec touch {} +
 
 ###  Supplementary material
 
-[Advanced_Linux_command-line_interface.pdf](https://github.com/psilantrolab/Documentation/files/10220932/Advanced_Linux_command-line_interface.pdf)
+[Advanced_Linux_command-line_interface.pdf](https://github.com/psilantrolab/Documentation/files/10220932/Advanced_Linux_command-line_interface.pdf) <br> 
+
 [Bash-Beginners-Guide.pdf](https://github.com/psilantrolab/Documentation/files/10220933/Bash-Beginners-Guide.pdf)
