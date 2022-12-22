@@ -258,18 +258,29 @@ Next with your ENV activated, fetch the template that you'll need. Niagara node 
 ```
 
 
-#SLURM script 
+### SLURM script 
 
 ```
 #!/bin/bash
-#SBATCH --time=24:00:00
+#SBATCH --time=3:00:00
 #SBATCH --nodes=1
-#SBATCH --account=rrg-mchakrav-ab
+#SBATCH --job-name=fmriprep_job
+#SBATCH --account=rrg-sponsor-ab
+#SBATCH --mail-type=FAIL (if you like to receive an email notification)
 
-path=/scratch/working/path/directory
-input=${path}/data
-output=${path}/outputfmriprep
-container=/scratch/user/containers/fmriprep-22.0.1.simg
+principal_path=/scratch/working/path/directory
+input_data=${principal_path}/data
+output_data=${principal_path}/outputfmriprep
+container_singularity=/scratch/user/containers/fmriprep-22.0.1.simg
+
+export SINGULARITYENV_TEMPLATEFLOW_HOME=/scratch/user/path/where/you/put/the/templateflow 
+singularity run --cleanenv -B /scratch:/scratch ${container_singularity} \
+${input_data} ${output_data} participant \
+ --participant_label 001 \
+ --skip_bids_validation \
+ --use-aroma \
+ --output-spaces MNI15200000000:res-1 \
+ --fs-license-file /scratch/user/principal_path/licence.txt  
 
 ````
 
