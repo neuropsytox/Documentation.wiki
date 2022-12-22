@@ -212,3 +212,65 @@ To output to the terminal the log file as it's been updated by the program we on
 ```
 tail -f /mnt/MD1200B/egarza/sfernandezl/logs/fmriprep.o14815.2
 ```
+
+
+# Niagara Compute Canada SciNet Consortium
+
+This is how we manage to run FMRIPREP using singularity and templateflow 
+
+## How to get templateflow in Niagara 
+
+As users we cannot use pip install directly, we must create a virtualenv as follows: 
+
+Load the version of python you need. You can check which version are available with ```module avail python```
+
+```
+module load python/3.7.9 
+```
+
+Create the virtual environment at path ENV
+```
+ENV=path/to/env/to/create
+```
+```
+virtualenv --no-download --python=python3.7 $ENV 
+```
+
+Activate it
+
+```
+source $ENV/bin/activate 
+```
+
+Now you can use pip, check if it is up to date
+
+```
+(ENV) user@nia: pip install --upgrade pip 
+``` 
+
+Next with your ENV activated, fetch the template that you'll need. Niagara node doesn't have access to the internet, so it's necessary to have all the files that you are gonna use. 
+
+```
+(ENV) user@nia: wget https://raw.githubusercontent.com/mgxd/fmriprep/enh/fetch-tf-templates/scripts/fetch_templates.py 
+(ENV) user@nia: python -m pip install --upgrade templateflow  
+(ENV) user@nia: mkdir <path-to-save-templateflow-templates> 
+(ENV) user@nia: python fetch_templates.py --tf-dir <path-to-save-templateflow-templates>
+```
+
+
+#SLURM script 
+
+```
+#!/bin/bash
+#SBATCH --time=24:00:00
+#SBATCH --nodes=1
+#SBATCH --account=rrg-mchakrav-ab
+
+path=/scratch/working/path/directory
+input=${path}/data
+output=${path}/outputfmriprep
+container=/scratch/user/containers/fmriprep-22.0.1.simg
+
+````
+
+
