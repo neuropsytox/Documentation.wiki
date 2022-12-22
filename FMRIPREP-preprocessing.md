@@ -218,6 +218,12 @@ tail -f /mnt/MD1200B/egarza/sfernandezl/logs/fmriprep.o14815.2
 
 This is how we manage to run FMRIPREP using singularity and templateflow 
 
+Niagara have singularity by default, but you could load the module if you like 
+
+```
+module load singularity/3.6.0
+```
+
 ## How to get templateflow in Niagara 
 
 As users we cannot use pip install directly, we must create a virtualenv as follows: 
@@ -257,6 +263,13 @@ Next with your ENV activated, fetch the template that you'll need. Niagara node 
 (ENV) user@nia: python fetch_templates.py --tf-dir <path-to-save-templateflow-templates>
 ```
 
+To create a script, use the 'nano' function, it must have a .sh termination. To save changes press control X and then answer to Yes (save changes) and then ENTER to confirm the name and exit. 
+
+```
+nano test_script.sh
+```
+
+This is an example of the script (pay attention, do not copy and paste, you must put your own paths, the paths that you are using in Niagara) 
 
 ### SLURM script 
 
@@ -284,4 +297,12 @@ ${input_data} ${output_data} participant \
 
 ````
 
+Run the script with SBATCH 
 
+```
+sbatch test_script.sh 
+```
+
+To learn more commands to monitor or to run the script for multiple subjects via a SLURM ARRAY see the link below
+
+[For monitoring jobs in SLURM](https://docs.scinet.utoronto.ca/index.php/Slurm#Monitoring_jobs)
