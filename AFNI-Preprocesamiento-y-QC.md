@@ -1,8 +1,6 @@
 # Primero correr todo en FSL
 
-```
-fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-020_T1w.nii -o sub-20_T1w_N4.nii
-```
+```fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-020_T1w.nii -o sub-20_T1w_N4.nii```
 
 ```module load freesurfer/7.4.1```
 
