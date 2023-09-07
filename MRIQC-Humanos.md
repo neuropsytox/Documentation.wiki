@@ -8,7 +8,36 @@ Se instala Docker Engine de la página [https://docs.docker.com/engine/install/u
 Una vez instalado, ya puede utilizarse con `mriqc`.
 Aquí hay más sobre estas instrucciones para MRIQC: [https://mriqc.readthedocs.io/en/latest/docker.html](https://mriqc.readthedocs.io/en/latest/docker.html)
 
+## Instalar MRIQC en contenedor
+
 Docker generalmente corre con el comando `sudo`
 
-sudo docker run -it --rm -v /mnt/d/Trabajo/Academia/Docencia/Cursos/2023/CursoRedes_2023/Practica/raw20:/data:ro -v /mnt/d/Trabajo/Academia/Docencia/Cursos/2023/CursoRedes_2023/Practica/practica20mriqcout:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant --participant_label 020
+Para instalar `mriqc` solo hay que correrlo con docker la primera vez.
+
+Por ejemplo, pueden correr esto:
+
+```sudo docker run -it nipreps/mriqc:latest --version```
+
+Docker bajará todos los archivos necesarios y los instalará. Esto puede pesar mucho y tardarse tiempo.
+
+## Correr MRIQC
+
+Los archivos deben estar en formato BIDS.
+
+Para correr un solo participante, por ejemplo el `sub-20`
+
+```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant --participant_label 020```
+
+Para correr a todos los participantes
+
+```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant```
+
+Ya que corra a todos, podemos correr el análisis de grupo.
+
+```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest /data /out group```
+
+
+
+
+
 
