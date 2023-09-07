@@ -36,6 +36,20 @@ Ya que corra a todos, podemos correr el análisis de grupo.
 
 ```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest /data /out group```
 
+## Correr MRIQC en el cluster C13 alias Don Clusterio
+
+Se usa `singularity` en lugar de `docker`. 
+
+Primero se crea un contenedor dentro de nuestro folder
+
+```sudo singularity build mriqc.sif docker://nipreps/mriqc```
+
+Luego se corre con `singularity` usando `fsl_sub`
+
+```fsl_sub -N sub-20 singularity run -B /path/to/data/bids -B /path/to/output mriqc.sif -m T1w bold --fd_thres 0.5 /bids /out participant```
+
+
+
 
 
 
