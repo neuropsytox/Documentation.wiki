@@ -1,20 +1,34 @@
-# Primero correr todo en FSL
+# AFNI Preprocesamiento y QC
+
+Este ejemplo es el Cluster C13, pero puede hacerse localmente aunque toma mucho tiempo.
+
+## Primero correr cada sujeto en Freesurfer
+
+Se corre un N4 para mejorar el contraste.
 
 ```fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-020_T1w.nii -o sub-20_T1w_N4.nii```
 
+Cargar el modulo Freesurfer
+
 ```module load freesurfer/7.4.1```
+
+```export SUBJECTS_DIR=/path/to/data```
 
 ```fsl_sub -N sub-20 recon-all -subject sub-20 -i sub-20_T1w_N4.nii -all```
 
-```export SUBJECTS_DIR=/misc/tezca/egarza/Practica/afniproc```
 
-# Al terminar, se corre todo para convertirlo a formato SUMA
+## Convertir de Freesurfer a SUMA
 
- ```@SUMA_Make_Spec_FS -sid sub-20 -NIFTI```
+```@SUMA_Make_Spec_FS -sid sub-20 -NIFTI```
 
-# Antes de correr afni_proc.py correr este SSWarper para obtener transformaciones y cerebro T1w sin craneo.
+# Correr un SSWarper
+
+Antes de correr afni_proc.py correr este SSWarper para obtener transformaciones y cerebro T1w sin craneo.
+Se corre con el comando siguiente, se puede hacer como script.
 
 ```tcsh SSwarper```
+
+Script
 
 ```
 #!/bin/tcsh
@@ -27,6 +41,16 @@ set SUMA="/misc/tezca/egarza/Practica/afniproc/SUMA"
                     -odir  $mainpath/sub20_anat_warped  \
                     -base  MNI152_2009_template_SSW.nii.gz
 ```
+
+## Correr AFNI PROC
+
+Al correr `afni_proc.py` se corre automaticamente el Quality Control.
+
+Se tiene que estar seguro donde estan los archivos, ya sea ponerlos todos en el mismo folder o solo dar los paths correctos.
+
+Primero se crea un script. Hay muchos ejemplos en la página de AFNI, este script lo modifiqué de este: [https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/afni_proc.py_sphx.html#example-11-resting-state-analysis-now-even-more-modern](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/afni_proc.py_sphx.html#example-11-resting-state-analysis-now-even-more-modern)
+
+Script
 
 ```
 #!/bin/tcsh
@@ -79,10 +103,13 @@ afni_proc.py                                                                    
     -html_review_style        pythonic
 ```
 
-# Correr 
+Después se corre el script así:
+
 ```tcsh afni_script3.test```
 
-# Correr afniproc.py
-```
-fsl_sub -N sub20afniproc tcsh -xef proc.sub-020.rest |& tee output.proc.sub-020.rest
-````
+# Correr Preprocesamiento
+
+Este script crea el script final para correr el preprocesamiento completo
+```fsl_sub -N sub20afniproc tcsh -xef proc.sub-020.rest |& tee output.proc.sub-020.rest````
+
+Para entender el QC, pueden revisar esta página: [https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html)
