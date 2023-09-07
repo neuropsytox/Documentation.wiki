@@ -1,4 +1,4 @@
-# AFNI Preprocesamiento y QC
+# AFNI Preprocesamiento y QC en Resting State
 
 Este ejemplo es el Cluster C13, pero puede hacerse localmente aunque toma mucho tiempo.
 
