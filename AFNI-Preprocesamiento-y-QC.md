@@ -1,7 +1,13 @@
-#Primero correr todo en FSL
+# Primero correr todo en FSL
+
+```
+fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-020_T1w.nii -o sub-20_T1w_N4.nii
+```
 
 ```module load freesurfer/7.4.1```
+
 ```fsl_sub -N sub-20 recon-all -subject sub-20 -i sub-20_T1w_N4.nii -all```
+
 ```export SUBJECTS_DIR=/misc/tezca/egarza/Practica/afniproc```
 
 # Al terminar, se corre todo para convertirlo a formato SUMA
