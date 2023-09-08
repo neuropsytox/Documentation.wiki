@@ -107,10 +107,36 @@ Después se corre el script así:
 
 ```tcsh afni_script3.test```
 
-# Correr Preprocesamiento
+## Correr Preprocesamiento
 
 Este script crea el script final para correr el preprocesamiento completo
 
 ```fsl_sub -N sub20afniproc tcsh -xef proc.sub-020.rest |& tee output.proc.sub-020.rest```
 
+# Quality Control
+
 Para entender el QC, pueden revisar esta página: [https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html)
+
+Para abrir y poder escribir en el `index.html` se requiere `Flask`de Python
+
+Correr primero:
+
+```
+python -c "import flask; print(flask.__version__)"
+
+python -c "import flask_cors; print(flask_cors.__version__)"
+```
+
+Si no esta instalado, correr
+
+```
+sudo apt install python3-flask python3-flask-cors
+```
+
+Luego correr esto para abrir el archivo y poder ahora si escribir. `Rate` debe estar en rojo.
+
+```
+open_apqc.py -infiles QC_*/index.html
+```
+
+
