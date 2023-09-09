@@ -133,7 +133,7 @@ Si no esta instalado, correr
 sudo apt install python3-flask python3-flask-cors
 ```
 
-Luego correr esto para abrir el archivo y poder ahora si escribir. `Rate` debe estar en rojo.
+Luego correr esto para abrir el archivo y poder ahora si escribir. `Rate` debe estar en verde, no tachado.
 
 ```
 open_apqc.py -infiles QC_*/index.html
