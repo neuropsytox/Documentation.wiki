@@ -306,3 +306,25 @@ sbatch test_script.sh
 To learn more commands to monitor or to run the script for multiple subjects via a SLURM ARRAY see the link below
 
 [For monitoring jobs in SLURM](https://docs.scinet.utoronto.ca/index.php/Slurm#Monitoring_jobs)
+
+# FMRIPREP en Cluster C13
+
+Para correrlo se recomienda un script. Recordar tener la licencia de Freesurfer text.
+
+```
+#!/bin/bash
+
+module load freesurfer/7.4.1
+
+export FS_LICENSE=/misc/tezca/egarza/license.txt
+
+home=/misc/tezca/egarza/Practica
+
+singularity run --cleanenv -B $home:/home -B /misc/tezca/egarza:/root fmriprep.sif /home/raw2 /home/fmriprepout participant \
+--participant-label 020 --resource-monitor --write-graph --ignore fieldmaps --fd-spike-threshold 0.5 \
+--fs-license-file /root/license.txt -w /home/fmriprepout/work
+```
+
+```
+fsl_sub -N fmriprep bash fmriprep.test
+```
