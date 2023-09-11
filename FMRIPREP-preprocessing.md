@@ -311,6 +311,8 @@ To learn more commands to monitor or to run the script for multiple subjects via
 
 Para correrlo se recomienda un script. Recordar tener la licencia de Freesurfer text.
 
+`fmriprep.test`
+
 ```
 #!/bin/bash
 
@@ -324,6 +326,9 @@ singularity run --cleanenv -B $home:/home -B /misc/tezca/egarza:/root fmriprep.s
 --participant-label 020 --resource-monitor --write-graph --ignore fieldmaps --fd-spike-threshold 0.5 \
 --fs-license-file /root/license.txt -w /home/fmriprepout/work
 ```
+
+The simplest way to run is using `fsl_sub`:
+
 
 ```
 fsl_sub -N fmriprep bash fmriprep.test
