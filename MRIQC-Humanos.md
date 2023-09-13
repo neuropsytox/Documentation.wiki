@@ -24,7 +24,7 @@ Docker bajará todos los archivos necesarios y los instalará. Esto puede pesar 
 
 Los archivos deben estar en formato BIDS.
 
-Para correr un solo participante, por ejemplo el `sub-20`
+Para correr un solo participante, por ejemplo el `sub-020`
 
 ```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant --participant_label 020```
 
