@@ -47,7 +47,7 @@ Cargar `singularity` con el comando:
 
 Primero se crea un contenedor dentro de nuestro folder
 
-```sudo singularity build mriqc.sif docker://nipreps/mriqc```
+```singularity build mriqc.sif docker://nipreps/mriqc```
 
 Luego se corre con `singularity` usando `fsl_sub`
 
