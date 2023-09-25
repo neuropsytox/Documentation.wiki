@@ -40,6 +40,11 @@ Ya que corra a todos, podemos correr el análisis de grupo.
 
 Se usa `singularity` en lugar de `docker`. 
 
+Cargar `singularity` con el comando:
+
+```module load apptainer/```
+
+
 Primero se crea un contenedor dentro de nuestro folder
 
 ```sudo singularity build mriqc.sif docker://nipreps/mriqc```
