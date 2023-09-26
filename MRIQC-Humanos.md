@@ -51,7 +51,7 @@ Primero se crea un contenedor dentro de nuestro folder
 
 Luego se corre con `singularity` usando `fsl_sub`
 
-```fsl_sub -N sub-20 singularity run -B /path/to/data/bids -B /path/to/output mriqc.sif -m T1w bold --fd_thres 0.5 /bids /out participant```
+```fsl_sub -N sub-20 singularity run -B /path/to/data/bids -B /path/to/output mriqc.sif -m T1w bold --fd_thres 0.5 /bids /out participant --participant_label 020 ```
 
 
 
