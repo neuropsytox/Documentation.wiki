@@ -1,5 +1,14 @@
 Useful commands for myself (Eduardo)
 
+# Mass Rename
+ 
+`rename`
+
+#To add prefix (with example):
+
+`rename -v 's/0/' *`
+
+#from '02_t1.nii.gz' to '002_t1.nii.gz'
 
 # Remove extension in loop
 
