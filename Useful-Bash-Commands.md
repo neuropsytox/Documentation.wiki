@@ -1,13 +1,13 @@
 Useful commands for myself (Eduardo)
 
 
-#Remove extension in loop
+# Remove extension in loop
 
 Use %.*, works like a charm.
 
 for f in *.mnc; do mnc2nii ${f} ${f%.*}.nii; done
 
-#$ for f in *.nii; do nii2mnc ${f} ${f%.*}.mnc; echo ${f%.*}.mnc; done
+$ for f in *.nii; do nii2mnc ${f} ${f%.*}.mnc; echo ${f%.*}.mnc; done
 
 # For removing any charater from the rear just use % then a wildcard. for example:
 
@@ -124,3 +124,13 @@ lapply(anovathalamus2, doANCOVAandSummarize)
 
 # Touch all Niagara
 find $SCRATCH -exec touch {} \;
+
+# Sumar una columna en un texto en bash
+
+Ejemplo:
+
+$ paste -sd+ AD_002_t1_vorn_SA.txt |bc
+
+#Loop
+
+for subject in AD_002 AD_003 AD_006 AD_008 AD_009 AD_010 AD_011 AD_012 AD_013 AD_014 AD_015 AD_016 AD_017 AD_018 AD_019 AD_020 AD_023 AD_024 AD_025 AD_026 AD_027 AD_030 AD_034 AD_035 AD_040 AD_043 AD_045 AD_046 AD_047 AD_048 AD_052 AD_053 AD_056 AD_057 AD_058 AD_060 AD_061 AD_064 AD_066 AD_067 AD_069 AD_070 AD_071 AD_072 AD_073 AD_074 AD_076 AD_080 AD_081 AD_083 AD_091 AD_092 AD_103 HC_001 HC_004 HC_005 HC_007 HC_021 HC_022 HC_028 HC_029 HC_031 HC_032 HC_033 HC_036 HC_037 HC_038 HC_041 HC_042 HC_044 HC_049 HC_050 HC_051 HC_054 HC_055 HC_059 HC_062 HC_065 HC_068 HC_075 HC_077 HC_078 HC_082 HC_084 HC_085 HC_086 HC_087 HC_088 HC_093 HC_094 HC_095 HC_097 HC_098 HC_099 HC_100 HC_101 HC_102; do paste -sd+ ${subject}_t1_vorn_SA.txt |bc; done
