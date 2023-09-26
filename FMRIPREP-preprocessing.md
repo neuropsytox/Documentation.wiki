@@ -317,12 +317,13 @@ Para correrlo se recomienda un script. Recordar tener la licencia de Freesurfer 
 #!/bin/bash
 
 module load freesurfer/7.4.1
+module load singularity
 
 export FS_LICENSE=/misc/tezca/egarza/license.txt
 
 home=/misc/tezca/egarza/Practica
 
-singularity run --cleanenv -B $home:/home -B /misc/tezca/egarza:/root fmriprep.sif /home/raw2 /home/fmriprepout participant \
+singularity run --cleanenv -B $home:/home fmriprep.sif /home/bids /home/fmriprepout participant \
 --participant-label 020 --resource-monitor --write-graph --ignore fieldmaps --fd-spike-threshold 0.5 \
 --fs-license-file /root/license.txt -w /home/fmriprepout/work
 ```
