@@ -61,6 +61,11 @@ Correr mejor el `b02b0_1.cnf` que es lo mismo pero hace subsampling `1`
 topup --imain=sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0_1.cnf --out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
 ```
 
+Si queremos pasar los field maps a SPM por ejemplo para usarlo en CONN Toolbox o SPM directamente, podemos usar este comando:
+
+```
+fslchfiletype NIFTI_PAIR ${fieldmap}/${i}_field ${fieldmap}/fpm_${i}_field_spm
+```
 -------------------------------------------------------------------
 
 Example
