@@ -1,3 +1,34 @@
+Se requiere el archivo funcional normal y el de la dirección opuesta.
+
+Con `fslroi` primero se extraen volumenes de cada archivo nifti. Sugiero los 3 primeros volúmenes.
+
+Primero el funcional normal:
+
+```
+fslroi sub-99_ses-01_task-switch_bold.nii.gz sub-99_ses-01_task-switch_bold-b0_blip_down 0 3
+```
+
+Luego el funcional opuesto:
+
+```
+fslroi sub-99_ses-01_task-switch_bold-pepolar.nii.gz sub-99_ses-01_task-switch_bold-b0_blip_up 0 3
+```
+
+Luego mezclar ambos archivos usando `fslmerge`
+
+```
+fslmerge -t sub-99_ses-01_task-switch_bold-both_b0 sub-99_ses-01_task-switch_bold-b0_blip_down.nii.gz sub-99_ses-01_task-switch_bold-b0_blip_up.nii.gz
+```
+Recordar crear un archivo que le diga a FSL cuantos volúmenes hay, cual es el opuesto (eje y suponemos) y cual es su Readout Time.
+
+Ya con este archivo se corre `topup`:
+
+```
+topup --imain sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0.cnf -out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
+```
+
+
+
 Example
 
 ```
