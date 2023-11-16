@@ -41,7 +41,7 @@ Finalmente se aplica el topup para crear el nuevo archivo. Este es solo si tuvie
 ```
 applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz,sub-99_ses-01_task-switch_bold-pepolar.nii.gz --inindex=1,4 --datain=acqparams.txt --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold_field --verbose
 ```
-Pero como solo es uno y la opuesta solo se usó para crear el field map, se usa:
+Pero como solo es una secuencia con volúmenes completos y la secuencia opuesta solo se usó para crear el field map, se usa:
 
 ```
 applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz --inindex=1 --datain=acqparams.txt --method=jac --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold-fmapcorr --verbose
