@@ -36,10 +36,15 @@ Ya con este archivo se corre `topup`:
 topup --imain sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0.cnf -out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
 ```
 
-Finalmente se aplica el topup para crear el nuevo archivo.
+Finalmente se aplica el topup para crear el nuevo archivo. Este es solo si tuvieramos 2 resonancias funcionales con mismo numero de volúmenes pero en direcciones opuestas:
 
 ```
-applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz,sub-99_ses-01_task-switch_bold-pepolar.nii.gz --inindex=1,2 --datain=acqparams.txt --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold_field --verbose
+applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz,sub-99_ses-01_task-switch_bold-pepolar.nii.gz --inindex=1,4 --datain=acqparams.txt --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold_field --verbose
+```
+Pero como solo es uno y la opuesta solo se usó para crear el field map, se usa:
+
+```
+applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz --inindex=1 --datain=acqparams.txt --method=jac --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold-fmapcorr --verbose
 ```
 
 El archivo resultante debe estar corregido. 
