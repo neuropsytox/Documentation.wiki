@@ -7,7 +7,7 @@ Example
 
 # SCRIPT FOR Field Mapping using TOPUP
 
-# Written by Eduardo Garza-Villarreal, Instituto Nacional de Psiquiatría, Mexico.
+# Written by Eduardo Garza-Villarreal
 
 #######################################################
 
