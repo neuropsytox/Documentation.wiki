@@ -19,7 +19,16 @@ Luego mezclar ambos archivos usando `fslmerge`
 ```
 fslmerge -t sub-99_ses-01_task-switch_bold-both_b0 sub-99_ses-01_task-switch_bold-b0_blip_down.nii.gz sub-99_ses-01_task-switch_bold-b0_blip_up.nii.gz
 ```
-Recordar crear un archivo que le diga a FSL cuantos volúmenes hay, cual es el opuesto (eje y suponemos) y cual es su Readout Time.
+Recordar crear un archivo de texto que le diga a FSL cuantos volúmenes hay, cual es el opuesto (eje y suponemos) y cual es su Readout Time.
+
+```
+0 1 0 0.021328
+0 1 0 0.021328
+0 1 0 0.021328
+0 -1 0 0.021328
+0 -1 0 0.021328
+0 -1 0 0.021328
+```
 
 Ya con este archivo se corre `topup`:
 
@@ -27,7 +36,27 @@ Ya con este archivo se corre `topup`:
 topup --imain sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0.cnf -out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
 ```
 
+Finalmente se aplica el topup para crear el nuevo archivo.
 
+```
+applytopup --imain=sub-99_ses-01_task-switch_bold.nii.gz,sub-99_ses-01_task-switch_bold-pepolar.nii.gz --inindex=1,2 --datain=acqparams.txt --topup=sub-99_ses-01_task-switch_bold_topup --out=sub-99_ses-01_task-switch_bold_field --verbose
+```
+
+El archivo resultante debe estar corregido. 
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+Si tienes cortes impares (i.e. 47), no deja correr topup con el Configuration file `b02b0.cnf` porque hace subsampling con `2`.
+
+`Topup::topup_clp::topup_clp: Subsampling levels incompatible with image data.`
+
+Correr mejor el `b02b0_1.cnf` que es lo mismo pero hace subsampling `1`
+
+```
+topup --imain=sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0_1.cnf --out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
+```
+
+-------------------------------------------------------------------
 
 Example
 
@@ -78,14 +107,4 @@ fslchfiletype NIFTI_PAIR ${fieldmap}/${i}_field ${fieldmap}/fpm_${i}_field_spm
 echo "!!!!!!!!!!!!! SUBJECT ${i} Finished !!!!!!!!!!!!!!!!!!!!!!!!"
 
 done
-```
-
-Si tienes cortes impares (i.e. 47), no deja correr topup con el Configuration file `b02b0.cnf` porque hace subsampling con `2`.
-
-`Topup::topup_clp::topup_clp: Subsampling levels incompatible with image data.`
-
-Correr mejor el `b02b0_1.cnf` que es lo mismo pero hace subsampling `1`
-
-```
-topup --imain=sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0_1.cnf --out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
 ```
