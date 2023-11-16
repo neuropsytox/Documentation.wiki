@@ -48,3 +48,13 @@ echo "!!!!!!!!!!!!! SUBJECT ${i} Finished !!!!!!!!!!!!!!!!!!!!!!!!"
 
 done
 ```
+
+Si tienes cortes impares (i.e. 47), no deja correr topup con el Configuration file `b02b0.cnf` porque hace subsampling con `2`.
+
+`Topup::topup_clp::topup_clp: Subsampling levels incompatible with image data.`
+
+Correr mejor el `b02b0_1.cnf` que es lo mismo pero hace subsampling `1`
+
+```
+topup --imain=sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0_1.cnf --out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
+```
