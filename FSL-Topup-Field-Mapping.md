@@ -33,7 +33,7 @@ Recordar crear un archivo de texto que le diga a FSL cuantos volúmenes hay, cua
 Ya con este archivo se corre `topup`:
 
 ```
-topup --imain sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0.cnf -out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
+topup --imain=sub-99_ses-01_task-switch_bold-both_b0.nii.gz --datain=acqparams.txt --config=b02b0.cnf --out=sub-99_ses-01_task-switch_bold_topup --fout=sub-99_ses-01_task-switch_bold_field -v
 ```
 
 Finalmente se aplica el topup para crear el nuevo archivo. Este es solo si tuvieramos 2 resonancias funcionales con mismo numero de volúmenes pero en direcciones opuestas:
