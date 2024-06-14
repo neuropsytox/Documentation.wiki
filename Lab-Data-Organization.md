@@ -106,7 +106,7 @@ subjects
    * CSVs or similar corresponding to the quality control of the raw data
    * Should contain notes as to why data is excluded
 
-Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and store inside this projects.
+Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and ask me to store it as raw data. It will have it own path for your READ ONLY use.
 
 ``code/``
 * You can store code here in any format.
