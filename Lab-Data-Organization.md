@@ -3,9 +3,10 @@
 The purpose of this document is to describe the minimum organization and documentation expected of all lab
 members for research projects they are undertaking.
 
-We have the Synology server with around 40 TB but it will run out quickly.
+We have the Synology Storage Server called `Zinana` (Otomi goddess) with around 40 TB but it will run out quickly.
 All staff and students will save their projects within `tezca`, `austin` and `gioria` from the main cluster. 
-Inside `misc` there will be 3 folders, `animal`, `human`, `cross`
+Inside `misc` there will be 3 folders, `animal`, `human`, `cross`. Inside each of those you can have your project created. 
+Certain folders will be backedup daily. Other will not.
 
 Top-level directory:
 ``<Recognizable name of project>``
@@ -16,6 +17,13 @@ Notes:
 Use relative paths in scripts as opposed to absolute, so that the entire project folder can be moved elsewhere and 
 still operate
 
+`PHD`, `MSc`, `BSc` projects should have that in the name.
+
+Example names of projects:
+
+`PHD-ALE-ALCOHOL`
+`SUDMEX-TMS`
+
 ## Contents
 
 ``README``
@@ -24,7 +32,7 @@ still operate
 * specific organizational details of directory structure not covered by this document
 * chronological log of major events in the project
 
-``raw_data/``
+``data/``
 * ``README`` per data type
    * Describe specific naming conventions for the project of raw data as well as how it is organized
    * Describe what data is present
@@ -33,6 +41,8 @@ subjects
 * Some kind of quality control document
    * CSVs or similar corresponding to the quality control of the raw data
    * Should contain notes as to why data is excluded
+
+Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and store inside this projects.
 
 ``preprocessed/``
 * Data from raw_data/ preprocessed or otherwise transformed into more usable form
