@@ -47,6 +47,12 @@ There will be 5 folders created:
 
 ``1-ProjectManagement/`` will have the following folders inside:
 
+``1-Proposal/``
+``2-Preregistrations/``
+``3-Finance/``
+``4-Reports``
+``5-Other/``
+
 
 
 ``data/``
