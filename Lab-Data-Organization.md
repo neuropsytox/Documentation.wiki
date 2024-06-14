@@ -51,13 +51,18 @@ There will be 5 folders created:
 
 ``1-ProjectManagement/`` will have the following folders inside:
 
-``1-Proposal/``
-``2-Preregistrations/``
-``3-Finance/``
-``4-Reports``
-``5-Other/``
+* ``1-Proposal/``
+* ``2-Preregistrations/``
+* ``3-Finance/``
+* ``4-Reports``
+* ``5-Other/``
 
+``2-Ethics/`` will have the following folders inside:
 
+* ``1-EthicsApprovals``
+* ``2-ConsentForms``
+
+``3-Experiment``will have the following folders inside:
 
 ``data/``
 * ``README`` per data type
