@@ -78,7 +78,7 @@ subjects
 
 Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and store inside this projects.
 
-``code``
+``code/``
 * You can store code here in any format.
 
 ``preprocessed/``
@@ -111,10 +111,10 @@ Raw data will be stored elsewhere in Synology and will only be available writabl
 
 ``4-Dissemination/`` will have the following folders inside:
 
-*``1-Presentations``
-*``2-Publications``
-*``3-Posters``
-*``4-Other``
+* ``1-Presentations``
+* ``2-Publications``
+* ``3-Posters``
+* ``4-Other``
 
 ``2-Publications`` will have the following folders inside:
 
