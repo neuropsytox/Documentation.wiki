@@ -25,6 +25,8 @@ Example names of projects:
 
 * `SUDMEX-TMS`
 
+If it's an "umbrella" project, subproject folders may be stored inside.
+
 ## Contents
 
 ``README``
@@ -32,6 +34,20 @@ Example names of projects:
 * contact information of any collaborators
 * specific organizational details of directory structure not covered by this document
 * chronological log of major events in the project
+
+## Second level folders
+
+There will be 5 folders created:
+
+* ``1-ProjectManagement/``
+* ``2-Ethics/``
+* ``3-Experiment/``
+* ``4-Dissemination/``
+* ``5-Other/``
+
+``1-ProjectManagement/`` will have the following folders inside:
+
+
 
 ``data/``
 * ``README`` per data type
@@ -45,19 +61,22 @@ subjects
 
 Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and store inside this projects.
 
+``code``
+* You can store code here in any format.
+
 ``preprocessed/``
-* Data from raw_data/ preprocessed or otherwise transformed into more usable form
+* Data from data/ preprocessed or otherwise transformed into more usable form
 * ``README`` per data type
    * Document what actions were taken
    * E.g. for behavioural data explain manual reformatting
    * Document renaming or such
-   * Okay to exclude raw data QC failures
+   * Okay to exclude data QC failures
 
 ``derivatives/``
-* Contains processing pipelines/results from things such as MAGeT/CIVET
+* Contains processing pipelines/results from things such as fMRIprep
 * ``README`` per processing type
    * Document commands used
-   * Version of pipeline (date downloaded for MAGeT)
+   * Version of pipeline or date downloaded
    * Inputs used for pipeline
       * Which files (what kind)
       * Which atlases, etc
