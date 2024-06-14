@@ -8,6 +8,36 @@ All staff and students will save their projects within `tezca`, `austin` and `gi
 Inside `misc` there will be 3 folders, `animal`, `human`, `cross`. Inside each of those you can have your project created. 
 Certain folders will be backedup daily. Other will not.
 
+Directory example:
+
+```
+├── 1-ProjectManagement
+│   ├── 1-Proposal
+│   ├── 2-Preregistrations
+│   ├── 3-Finance
+│   │   ├── Expenses
+│   │   └── Funding
+│   ├── 4-Reports
+│   └── 5-Other
+├── 2-Ethics
+│   ├── 1-EthicsApproval
+│   └── 2-ConsentForms
+├── 3-Experiment
+│   ├── analysis
+│   ├── code
+│   ├── data
+│   ├── derivatives
+│   └── preprocessed
+└── 4-Dissemination
+    ├── 1-Presentations
+    ├── 2-Publications
+    │   ├── communications
+    │   └── paper
+    │       └── figures
+    ├── 3-Posters
+    └── 4-Other
+```
+
 Top-level directory:
 ``<Recognizable name of project>``
 - something that others would recognize if at all possible
