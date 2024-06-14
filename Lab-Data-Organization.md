@@ -6,7 +6,7 @@ members for research projects they are undertaking.
 We have the Synology Storage Server called `Zinana` (Otomi goddess) with around 40 TB but it will run out quickly.
 All staff and students will save their projects within `tezca`, `austin` and `gioria` from the main cluster. 
 Inside `misc` there will be 3 folders, `animal`, `human`, `cross`. Inside each of those you can have your project created. 
-Certain folders will be backedup daily. Other will not.
+Certain folders will be backed up daily. Other will not.
 
 Directory example:
 
@@ -164,4 +164,10 @@ For collaborator projects
 ``communications/``
 * Print to PDF copies of emails between you and the collaborator going over project details
 
+Everything from these folders will be backed up except for
 
+```
+├── 3-Experiment
+│   ├── data
+│   └── preprocessed
+```
