@@ -49,6 +49,8 @@ There will be 5 folders created:
 
 * ``5-Other/``
 
+Each folder will have subfolders.
+
 ``1-ProjectManagement/`` will have the following folders inside:
 
 * ``1-Proposal/``
@@ -59,8 +61,8 @@ There will be 5 folders created:
 
 ``2-Ethics/`` will have the following folders inside:
 
-* ``1-EthicsApprovals``
-* ``2-ConsentForms``
+* ``1-EthicsApprovals/``
+* ``2-ConsentForms/``
 
 ``3-Experiment``will have the following folders inside:
 
@@ -107,6 +109,15 @@ Raw data will be stored elsewhere in Synology and will only be available writabl
 * Keep old scripts and name with date
    * Don't delete old attempts at analysis if not fruitful
 
+``4-Dissemination/`` will have the following folders inside:
+
+*``1-Presentations``
+*``2-Publications``
+*``3-Posters``
+*``4-Other``
+
+``2-Publications`` will have the following folders inside:
+
 ``paper/``
 * Copy of submitted paper version
 * Submission letter
@@ -122,4 +133,5 @@ Raw data will be stored elsewhere in Synology and will only be available writabl
 For collaborator projects
 ``communications/``
 * Print to PDF copies of emails between you and the collaborator going over project details
+
 
