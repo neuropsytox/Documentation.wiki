@@ -21,8 +21,9 @@ still operate
 
 Example names of projects:
 
-`PHD-ALE-ALCOHOL`
-`SUDMEX-TMS`
+* `PHD-ALE-ALCOHOL`
+
+* `SUDMEX-TMS`
 
 ## Contents
 
