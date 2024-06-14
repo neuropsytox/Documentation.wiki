@@ -40,9 +40,13 @@ If it's an "umbrella" project, subproject folders may be stored inside.
 There will be 5 folders created:
 
 * ``1-ProjectManagement/``
+
 * ``2-Ethics/``
+
 * ``3-Experiment/``
+
 * ``4-Dissemination/``
+
 * ``5-Other/``
 
 ``1-ProjectManagement/`` will have the following folders inside:
