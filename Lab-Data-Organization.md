@@ -105,7 +105,7 @@ subjects
 * Some kind of quality control document
    * CSVs or similar corresponding to the quality control of the raw data
    * Should contain notes as to why data is excluded
-* Different type of data will have different folders and we must use the `BIDS` framework. https://bids.neuroimaging.io/
+* Different type of data will have different folders and we must use the `BIDS` framework. https://bids-specification.readthedocs.io/en/stable/
 
 Raw data will be stored elsewhere in Synology and will only be available writable by me, Eduardo. Therefore, it is recomended to transform the data to `BIDS` and ask me to store it as raw data. It will have it own path for your READ ONLY use.
 
