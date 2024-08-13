@@ -79,13 +79,13 @@ If you are working with a SLURM cluster and have dcm2bids as an environment. You
 conda activate dcm2bids
 
 # Set the base directory where the DICOM files are located
-base_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project/sourcedata"
+base_dir="/misc/directory/alopez/patients/bids_project/sourcedata"
 
 # Set the output directory for the BIDS format
-bids_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project"
+bids_dir="/misc/directory/alopez/patients/bids_project"
 
 # Subjects list 
-subjects=("22")
+subjects=("01")
 
 # Session list
 sessions = ("01" "02")
