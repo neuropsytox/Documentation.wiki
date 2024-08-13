@@ -1,7 +1,7 @@
 # How to convert DICOM files to BIDS format
 
 You'll need to have dcm2niix and dcm2bids in your computer or as a conda environment in your clusters. 
-[Installation instructions](https://unfmontreal.github.io/Dcm2Bids/docs/get-started/install/#install-dcm2bids)
+[Installation instructions](https://unfmontreal.github.io/Dcm2Bids)
 
 Another option is to install MRIcroGL to install dcm2niix. 
 [MRIcroGL](https://www.nitrc.org/projects/mricrogl/)
