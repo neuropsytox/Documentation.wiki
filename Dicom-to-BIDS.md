@@ -69,3 +69,32 @@ sleep 10
 done
 
 ```
+
+If you are working with a SLURM cluster and have dcm2bids as an environment. You could want to use the next script. 
+
+
+```
+#!/bin/bash
+
+conda activate dcm2bids
+
+# Set the base directory where the DICOM files are located
+base_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project/sourcedata"
+
+# Set the output directory for the BIDS format
+bids_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project"
+
+# Subjects list 
+subjects=("22")
+
+# Session list
+sessions = ("01" "02")
+
+
+# Convert DICOM to NIfTI for each subject
+for subject in "${subjects[@]}"; do
+  for session in "${sessions[@]"; do
+    fsl_sub -T 2 -l "bids_dir"/tmp_dcm2bids/log dcm2bids -d "$base_dir" -p "$subject" -s "$session" --config "$bids_dir"/code/config.json -o "$bids_dir"/sub-"$subject"/ses-"$session" -m y -v y -z y  --force_dcm2bids -l DEBUG 
+  done
+done
+```
