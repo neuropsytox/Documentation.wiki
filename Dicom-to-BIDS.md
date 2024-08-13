@@ -78,7 +78,7 @@ Create the bids directories
 #!/bin/bash
 
 #Set the path where the directories will be created
-base_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project"
+base_dir="/misc/directory/alopez/patients/bids_project"
 
 # Create directories for subjects 16, 17, and 18
 for subject in 16 17 18; do
