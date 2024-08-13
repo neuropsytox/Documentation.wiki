@@ -73,6 +73,28 @@ done
 If you are working with a SLURM cluster and have dcm2bids as an environment. You could want to use the next script. 
 
 
+Create the bids directories
+```
+#!/bin/bash
+
+#Set the path where the directories will be created
+base_dir="/misc/tesla1/alopez/nobackup2/patients/bids_project"
+
+# Create directories for subjects 16, 17, and 18
+for subject in 16 17 18; do
+  for session in 01 02; do
+     mkdir -p "$base_dir"/sub-"$subject"
+     mkdir -p "$base_dir"/sub-"$subject"/ses-"$session"
+     mkdir -p "$base_dir"/sub-"$subject"/ses-"$session"/anat
+     mkdir -p "$base_dir"/sub-"$subject"/ses-"$session"/func
+     mkdir -p "$base_dir"/sub-"$subject"/ses-"$session"/fmap
+     mkdir -p "$base_dir"/sub-"$subject"/ses-"$session"/dwi
+  done
+done
+```
+
+
+Convert your dicom archives to nifti and put it in the bids format
 ```
 #!/bin/bash
 
