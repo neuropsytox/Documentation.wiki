@@ -6,7 +6,7 @@ Se recomienda usar contenedores basados en `docker` o `singularity`.
 
 Se instala Docker Engine de la página [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/).
 Una vez instalado, ya puede utilizarse con `mriqc`.
-Aquí hay más sobre estas instrucciones para MRIQC: [https://mriqc.readthedocs.io/en/latest/docker.html](https://mriqc.readthedocs.io/en/latest/docker.html)
+Aquí hay más sobre estas instrucciones para MRIQC: [https://www.nipreps.org/apps/docker/](https://www.nipreps.org/apps/docker/)
 
 ## Instalar MRIQC en contenedor
 
