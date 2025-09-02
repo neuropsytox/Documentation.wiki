@@ -1,6 +1,7 @@
 # MRIQC para humanos
 
 Se recomienda usar contenedores basados en `docker` o `singularity`.
+Aquí hay un video con instrucciones similares como Tutorial: [Curso Redes - Practica MRIQC 5 - Quality Control](https://youtu.be/SyqWGyHzMeU?si=ol57QqcBbJo61-ks)
 
 ## Instalar Docker
 
@@ -24,19 +25,48 @@ Docker bajará todos los archivos necesarios y los instalará. Esto puede pesar 
 
 Los archivos deben estar en formato BIDS.
 
-Para correr un solo participante, por ejemplo el `sub-020`
+Para correr un solo participante, por ejemplo el `sub-112` y el `sub-115`
 
-```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant --participant_label 020```
+```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest /data /out participant --participant_label label```
 
-Para correr a todos los participantes
+o en el ejemplo:
 
-```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest -m T1w bold --fd_thres 0.5 /data /out participant```
+```
+sudo docker run -ti --rm \
+-v $curso/data_00_basic:/data:ro \
+-v $curso/derivatives/mriqc:/out \
+nipreps/mriqc \
+/data /out \
+participant --participant_label 112 115
+```
+
+Para correr a todos los participantes:
+
+```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest /data /out participant```
+
+```
+sudo docker run -ti --rm \
+-v $curso/data_00_basic:/data:ro \
+-v $curso/derivatives/mriqc:/out \
+nipreps/mriqc \
+/data /out \
+participant
+```
 
 Ya que corra a todos, podemos correr el análisis de grupo.
 
 ```sudo docker run -it --rm -v /path/to/data/bids:/data:ro -v /path/to/output:/out nipreps/mriqc:latest /data /out group```
 
-## Correr MRIQC en el cluster C13 alias Don Clusterio
+```
+sudo docker run -ti --rm \
+-v $curso/data_00_basic:/data:ro \
+-v $curso/derivatives/mriqc:/out \
+nipreps/mriqc \
+/data /out \
+group
+```
+
+## Correr MRIQC en el cluster C13 alias Don Clusterio (Ejemplo Opcional)
 
 Se usa `singularity` en lugar de `docker`. 
 
