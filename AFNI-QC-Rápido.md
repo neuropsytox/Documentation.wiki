@@ -121,3 +121,13 @@ Si se quieren hacer roedores u otros animales, es necesario agregar el `-templat
 Al correrlo va a crear el script final, y en ese hay que modificar el `-blur` a algo que sea para ratas por ejemplo (0.5 en lugar de 6 o 0 incluso).
 
 Se corre el script `afniqc`, yo lo hago usando `bash afniqc`. En mi computadora y con estos datos tarda 1 hora y media por sujeto aproximadamente. 
+
+Al terminar nos da un folder, en este caso `sub-603.qc.results`. Dentro, hay que buscar el folder `QC_sub-603.qc` y el archivo index.html que tiene el resumen de información. 
+Para abrirlo correctamente, se utiliza el comando:
+
+```
+open_apqc.py -infiles QC_sub-603.qc/index.html
+```
+
+Al abrirlo, podemos interactuar con la pagina y los cambios se guardan.
+
