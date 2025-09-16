@@ -12,9 +12,9 @@ Cargar el modulo Freesurfer
 
 ```module load freesurfer/7.4.1```
 
-```export SUBJECTS_DIR=/path/to/data```
+```export SUBJECTS_DIR=/path/to/data/derivatives/freesurfer```
 
-```fsl_sub -N sub-20 recon-all -subject sub-20 -i sub-20_T1w_N4.nii -all```
+```fsl_sub -N sub-20 recon-all -subject sub-20 -i /path/sub-20_T1w_N4.nii -all```
 
 
 ## Convertir de Freesurfer a SUMA
