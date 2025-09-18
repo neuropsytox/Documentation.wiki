@@ -32,6 +32,11 @@ afni -niml & suma -spec std.141.sub-112_both.spec -sv sub-112_SurfVolcopy.nii
 Me salía un error por usar AFNI viejo del cluster C13. Tuve que convertir el NIFTI para que no tuviera un problema de header.
 
 ```
+3drefit -newid sub-111_SurfVol.nii
+```
+o
+
+```
 3dcopy sub-112_SurfVol.nii sub-112_SurfVolcopy.nii
 ```
 
