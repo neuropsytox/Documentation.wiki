@@ -21,6 +21,20 @@ Cargar el modulo Freesurfer
 
 ```@SUMA_Make_Spec_FS -sid sub-20 -NIFTI```
 
+## Revisa los resultados de Freesurfer con SUMA
+
+Dentro del folder de SUMA donde convertiste todo de Freesurfer>
+
+```
+afni -niml & suma -spec std.141.sub-112_both.spec -sv sub-112_SurfVolcopy.nii
+```
+
+Me salía un error por usar AFNI viejo del cluster C13. Tuve que convertir el NIFTI para que no tuviera un problema de header.
+
+```
+3dcopy sub-112_SurfVol.nii sub-112_SurfVolcopy.nii
+```
+
 # Correr un SSWarper
 
 Antes de correr afni_proc.py correr este SSWarper para obtener transformaciones y cerebro T1w sin craneo.
