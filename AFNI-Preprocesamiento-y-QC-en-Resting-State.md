@@ -6,7 +6,7 @@ Este ejemplo es el Cluster C13, pero puede hacerse localmente aunque toma mucho 
 
 Se corre un N4 para mejorar el contraste.
 
-```fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-020_T1w.nii -o sub-20_T1w_N4.nii```
+```fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-112_T1w.nii -o sub-112_T1w_N4.nii```
 
 Cargar el modulo Freesurfer
 
@@ -14,7 +14,7 @@ Cargar el modulo Freesurfer
 
 ```export SUBJECTS_DIR=/path/to/data/derivatives/freesurfer```
 
-```fsl_sub -N sub-20 recon-all -subject sub-20 -i /path/sub-20_T1w_N4.nii -all```
+```fsl_sub -N sub-112 recon-all -subject sub-112 -i /path/sub-112_T1w_N4.nii -all```
 
 
 ## Convertir de Freesurfer a SUMA
