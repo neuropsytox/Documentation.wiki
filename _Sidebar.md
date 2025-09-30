@@ -44,7 +44,6 @@
 + Preprocessing extras
   + [Defacing 3D anatomical data](./Defacing-3D-anatomical-data)
   + [Gibbs Rings](./Gibbs-Ringing)
-  + []()
 + BIDS
   + [Dicom to BIDS](./Dicom-to-BIDS)
 + Niagara 
