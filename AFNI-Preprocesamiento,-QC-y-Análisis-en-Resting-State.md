@@ -282,6 +282,12 @@ open_apqc.py -infiles QC_*/index.html
 Corregir Global Signal es aún un gran tema y soy partidario de no hacerlo, pero hay que hacer algo para seguir corrigiendo por señales fisiológicas y movimiento. En AFNI recomiendan [GCOR](https://afni.nimh.nih.gov/pub/dist/edu/latest/RestingState_Denoising/RestingState_Denoising.pdf). Este se extrae ya de `afni_proc.py`:
 
  ```
-grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}'
+grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}' > GCOR.txt
+```
+# Análisis
+
+Ya con todos los mapas de correlacion en Z para análisis, se debe escoger el tipo de análisis. Para este ejemplo, usaré `3dttest++` ya que es una comparación simple entre grupos con covariable GCOR.
+
+```
 ```
 
