@@ -284,6 +284,19 @@ Corregir Global Signal es aún un gran tema y soy partidario de no hacerlo, pero
  ```
 grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}' > GCOR.txt
 ```
+
+# Generar semilla del PCC
+
+```
+for suj in sub-021 sub-022 sub-023 sub-024 sub-025 sub-026 sub-027  \
+sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 \
+sub-036 sub-038 sub-091;do 3dUndump -prefix seeds/${suj}-lh-PCC-BA31  \
+-master $suj.rest.results/errts.$suj.rest.fanaticor+tlrc. -srad 5 -xyz lh-PCC-BA31.txt; done
+```
+
+# Generar mapa de semilla por sujeto
+
+
 # Análisis
 
 Ya con todos los mapas de correlacion en Z para análisis, se debe escoger el tipo de análisis. Para este ejemplo, usaré `3dttest++` ya que es una comparación simple entre grupos.
