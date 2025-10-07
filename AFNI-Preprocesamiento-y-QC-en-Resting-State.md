@@ -23,6 +23,8 @@ fsl_sub -N N4afni${suj} N4BiasFieldCorrection -d 3 -i $data/$suj/anat/${suj}_T1w
 done
 ```
 
+`bash 01_runN4`
+
 Cargar el modulo Freesurfer
 
 ```module load freesurfer/7.4.1```
@@ -51,6 +53,8 @@ fsl_sub -N fs${suj} recon-all -all -subject ${suj}	\
 done
 ```
 
+`bash 02_runfs`
+
 ## Convertir de Freesurfer a SUMA
 
 ```@SUMA_Make_Spec_FS -sid sub-20 -NIFTI```
@@ -76,6 +80,8 @@ fsl_sub -N FS2SUMA_$suj @SUMA_Make_Spec_FS -sid ${suj} -NIFTI
 
 done
 ```
+
+`bash 03_runFS2SUMA`
 
 ## Revisa los resultados de Freesurfer con SUMA
 
@@ -103,6 +109,9 @@ Se corre con el comando siguiente, se puede hacer como script.
 
 ```tcsh SSwarper```
 
+Primero creo un folder dentro de `derivatives_raw20` llamado `afniproc`.
+Dentro, creo un folder llamado `AFNI_01_SSWarp`
+
 Script
 
 ```
@@ -128,6 +137,8 @@ fsl_sub -N SSWarper_${suj} @SSwarper -input ${data}/${suj}/anat/${suj}_T1w_N4.ni
 done
 ```
 
+`bash 04_runSSWarper`
+
 ## Correr AFNI PROC
 
 Al correr `afni_proc.py` se corre automaticamente el Quality Control.
@@ -136,68 +147,126 @@ Se tiene que estar seguro donde estan los archivos, ya sea ponerlos todos en el 
 
 Primero se crea un script. Hay muchos ejemplos en la página de AFNI, este script lo modifiqué de este: [https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/afni_proc.py_sphx.html#example-11-resting-state-analysis-now-even-more-modern](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/afni_proc.py_sphx.html#example-11-resting-state-analysis-now-even-more-modern)
 
-Script
+Creo un folder dentro de `afniproc` llamado `AFNI_02_rest` y copio dentro el siguiente script:
 
 ```
 #!/bin/tcsh
 
-set mainpath="/misc/tezca/egarza/Practica/afniproc"
-set SUMA="/misc/tezca/egarza/Practica/afniproc/SUMA"
-set warp="/misc/tezca/egarza/Practica/afniproc/sub20_anat_warped"
+#module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
 
-afni_proc.py                                                                                            \
-    -subj_id                  sub-020.rest                                                              \
-    -blocks                   despike tshift align tlrc volreg blur                                     \
-                              mask scale regress                                                        \
-    -radial_correlate_blocks  tcat volreg regress                                                       \
-    -copy_anat                $warp/anatSS.sub20.nii                                                            \
-    -anat_has_skull           no                                                                        \
-    -anat_follower            anat_w_skull anat $warp/anatU.sub20.nii                                           \
-    -anat_follower_ROI        aaseg anat                                                                \
-                              $SUMA/aparc.a2009s+aseg_REN_all.nii.gz                                            \
-    -anat_follower_ROI        aeseg epi                                                                 \
-                              $SUMA/aparc.a2009s+aseg_REN_all.nii.gz                                            \
-    -anat_follower_ROI        FSvent epi $SUMA/fs_ap_latvent.nii.gz                                             \
-    -anat_follower_ROI        FSWe epi $SUMA/fs_ap_wm.nii.gz                                                    \
-    -anat_follower_erode      FSvent FSWe                                                               \
-    -dsets                    $mainpath/sub-020_task-rest_bold.nii.gz        \
-    -tcat_remove_first_trs    2                                                                         \
-    -align_unifize_epi        local                                                                     \
-    -align_opts_aea           -cost lpc+ZZ                                                              \
-                              -giant_move                                                               \
-                              -check_flip                                                               \
-    -tlrc_base                MNI152_2009_template_SSW.nii.gz                                           \
-    -tlrc_NL_warp                                                                                       \
-    -tlrc_NL_warped_dsets     $warp/anatQQ.sub20.nii $warp/anatQQ.sub20.aff12.1D                                \
-                              $warp/anatQQ.sub20_WARP.nii                                                       \
-    -volreg_align_to          MIN_OUTLIER                                                               \
-    -volreg_align_e2a                                                                                   \
-    -volreg_tlrc_warp                                                                                   \
-    -blur_size                4                                                                         \
-    -mask_epi_anat            yes                                                                       \
-    -regress_motion_per_run                                                                             \
-    -regress_ROI_PC           FSvent 3                                                                  \
-    -regress_ROI_PC_per_run   FSvent                                                                    \
-    -regress_make_corr_vols   aeseg FSvent                                                              \
-    -regress_anaticor_fast                                                                              \
-    -regress_anaticor_label   FSWe                                                                      \
-    -regress_censor_motion    0.2                                                                       \
-    -regress_censor_outliers  0.05                                                                      \
-    -regress_apply_mot_types  demean deriv                                                              \
-    -regress_est_blur_epits                                                                             \
-    -regress_est_blur_errts                                                                             \
+# --------------------------------------------------
+# note fixed top-level directories
+
+set SUMA=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/raw20fs/
+set warp=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/afniproc/AFNI_01_SSWarp/
+set data_root = /misc/tezca/egarza/afni_practice2025/
+set input_root = $data_root/raw20
+set output_root = $data_root/derivatives_raw20/afniproc/AFNI_02_rest
+
+set subjects = (sub-021 sub-022 sub-023 sub-024 sub-025 sub-025	\
+sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032	\
+sub-033 sub-034 sub-035 sub-036 sub-038 sub-091)
+
+# process all subjects
+
+foreach suj ($subjects)
+
+#sub-022 sub-023 sub-024 sub-025  \
+#sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 \
+#sub-033 sub-034 sub-035 sub-036 sub-038 sub-091;
+
+# --------------------------------------------------
+   # note input and output directories
+   set subj_indir = $input_root/$suj/func
+   set subj_outdir = $output_root/$suj
+
+# --------------------------------------------------
+   # if output dir exists, this subject has already been processed
+   if ( -d $subj_outdir ) then
+      echo "** results dir already exists, skipping subject $suj"
+      continue
+   endif
+
+# --------------------------------------------------
+   # otherwise create the output directory, write an afni_proc.py
+   # command to it, and fire it up
+
+   mkdir -p $subj_outdir
+   cd $subj_outdir
+
+# create a run.afni_proc script in this directory
+   cat > run.afni_proc << EOF
+
+afni_proc.py                                                         \
+    -subj_id                  ${suj}.rest                             \
+    -blocks                   despike tshift align tlrc volreg blur  \
+                              mask scale regress                     \
+    -radial_correlate_blocks  tcat volreg regress                    \
+    -copy_anat                $warp/${suj}_anat_warped/anatSS.${suj}.nii                          \
+    -anat_has_skull           no                                     \
+    -anat_follower            anat_w_skull anat $warp/${suj}_anat_warped/anatU.${suj}.nii         \
+    -anat_follower_ROI        aaseg anat                             \
+                              $SUMA/${suj}/SUMA/aparc.a2009s+aseg_REN_all.nii.gz       \
+    -anat_follower_ROI        aeseg epi                              \
+                              $SUMA/${suj}/SUMA/aparc.a2009s+aseg_REN_all.nii.gz       \
+    -anat_follower_ROI        FSvent epi $SUMA/${suj}/SUMA/fs_ap_latvent.nii.gz        \
+    -anat_follower_ROI        FSWe epi $SUMA/${suj}/SUMA/fs_ap_wm.nii.gz               \
+    -anat_follower_erode      FSvent FSWe                            \
+    -dsets                    $subj_indir/${suj}_task-rest_bold.nii.gz                    \
+    -align_unifize_epi        local                                  \
+    -align_opts_aea           -cost lpc+ZZ                           \
+                              -giant_move                            \
+                              -check_flip                            \
+    -tlrc_base                MNI152_2009_template_SSW.nii.gz        \
+    -tlrc_NL_warp                                                    \
+    -tlrc_NL_warped_dsets     $warp/${suj}_anat_warped/anatQQ.${suj}.nii $warp/${suj}_anat_warped/anatQQ.${suj}.aff12.1D       \
+                              $warp/${suj}_anat_warped/anatQQ.${suj}_WARP.nii                     \
+    -volreg_align_to          MIN_OUTLIER                            \
+    -volreg_align_e2a                                                \
+    -volreg_tlrc_warp                                                \
+    -mask_epi_anat            yes                                    \
+    -blur_size                4                                      \
+    -regress_apply_mot_types  demean deriv                           \
+    -regress_motion_per_run                                          \
+    -regress_anaticor_fast                                           \
+    -regress_anaticor_label   FSWe                                   \
+    -regress_ROI_PC           FSvent 3                               \
+    -regress_ROI_PC_per_run   FSvent                                 \
+    -regress_censor_motion    0.2                                    \
+    -regress_censor_outliers  0.05                                   \
+    -regress_make_corr_vols   aeseg FSvent                           \
+    -regress_est_blur_epits                                          \
+    -regress_est_blur_errts                                          \
     -html_review_style        pythonic
+
+EOF
+# EOF terminates the 'cat > run.afni_proc' command, above
+# (it must not be indented in the script)
+
+   # now run the analysis (generate proc and execute)
+   tcsh run.afni_proc
+
+# end loop over subjects
+end
 ```
 
 Después se corre el script así:
 
-```tcsh afni_script3.test```
+```tcsh afniproc_raw```
 
 ## Correr Preprocesamiento
 
 Este script crea el script final para correr el preprocesamiento completo
 
 ```fsl_sub -N sub20afniproc tcsh -xef proc.sub-020.rest |& tee output.proc.sub-020.rest```
+
+En forma de script para muchos sujetos:
+
+```
+for suj in sub-021 sub-022 sub-023 sub-024 sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 sub-036 sub-038 sub-091; do fsl_sub -N afniproc_$suj tcsh -xef $suj/proc.$suj.rest 2>&1 | tee $suj/output.proc.$suj.rest; done
+```
+
+
 
 # Quality Control
 
