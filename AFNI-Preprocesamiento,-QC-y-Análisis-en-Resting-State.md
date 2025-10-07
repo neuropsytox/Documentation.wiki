@@ -296,6 +296,27 @@ sub-036 sub-038 sub-091;do 3dUndump -prefix seeds/${suj}-lh-PCC-BA31  \
 
 # Generar mapa de semilla por sujeto
 
+```
+#!/bin/bash
+
+module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
+
+export data=/misc/tezca/egarza/afni_practice2025/raw20
+export derivatives=/tezca/egarza/afni_practice2025/derivatives_raw20
+export output=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/afniproc/AFNI_02_rest
+
+for suj in sub-021 sub-022 sub-023 sub-024 sub-025 sub-026 sub-027  \
+sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 \
+sub-036 sub-038 sub-091;
+
+do
+
+fsl_sub -N CORR-PCC-$suj 3dNetCorr -inset $output/${suj}.rest.results/errts.${suj}.rest.fanaticor+tlrc  \
+-in_rois seeds/${suj}-lh-PCC-BA31+tlrc  \
+-ts_wb_corr -ts_wb_Z -ts_out -ts_indiv -prefix $output/${suj}.rest.results/${suj}.CORR-PCC
+
+done
+```
 
 # Análisis
 
