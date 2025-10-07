@@ -1,3 +1,6 @@
+***
+## Ir a como usar [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids) en Don Clusterio
+
 # How to convert DICOM files to BIDS format
 
 You'll need to have dcm2niix and dcm2bids in your computer or as a conda environment in your clusters. 
@@ -120,7 +123,3 @@ for subject in "${subjects[@]}"; do
   done
 done
 ```
-
-
-***
-## Ir a como usar [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids) en Don Clusterio
