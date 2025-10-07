@@ -272,23 +272,6 @@ for suj in sub-021 sub-022 sub-023 sub-024 sub-025 sub-026 sub-027 sub-028 sub-0
 
 Para entender el QC, pueden revisar esta página: [https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/tutorials/apqc_html/apqc_ex1.html)
 
-Para abrir y poder escribir en el `index.html` se requiere `Flask`de Python
-
-Correr primero:
-
-```
-python -c "import flask; print(flask.__version__)"
-
-python -c "import flask_cors; print(flask_cors.__version__)"
-```
-
-Si no esta instalado, correr
-
-```
-sudo apt install python3-flask python3-flask-cors
-```
-
-Luego correr esto para abrir el archivo y poder ahora si escribir. `Rate` debe estar en verde, no tachado.
 
 ```
 open_apqc.py -infiles QC_*/index.html
