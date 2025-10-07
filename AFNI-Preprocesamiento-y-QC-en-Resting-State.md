@@ -8,6 +8,21 @@ Se corre un N4 para mejorar el contraste.
 
 ```fsl_sub -N N4afni N4BiasFieldCorrection -d 3 -i sub-112_T1w.nii -o sub-112_T1w_N4.nii```
 
+Ejemplo de script en Cluster C13:
+
+```
+module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
+
+export data=/misc/tezca/egarza/afni_practice2025/raw20/
+
+for suj in sub-020 sub-021 sub-022 sub-023 sub-024 sub-025 sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 sub-036 sub-038 sub-091 sub-093;
+do
+
+fsl_sub -N N4afni${suj} N4BiasFieldCorrection -d 3 -i $data/$suj/anat/${suj}_T1w.nii.gz -o $data/$suj/anat/${suj}_T1w_N4.nii.gz
+
+done
+```
+
 Cargar el modulo Freesurfer
 
 ```module load freesurfer/7.4.1```
@@ -16,10 +31,51 @@ Cargar el modulo Freesurfer
 
 ```fsl_sub -N sub-112 recon-all -subject sub-112 -i /path/sub-112_T1w_N4.nii -all```
 
+Ejemplo de script en Cluster C13:
+
+```
+module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
+
+export SUBJECTS_DIR=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/raw20fs
+export data=/misc/tezca/egarza/afni_practice2025/raw20
+
+
+for suj in sub-020 sub-021 sub-022 sub-023 sub-024 sub-025 sub-025 sub-026 sub-027       \
+sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 sub-036 sub-038 sub-091 sub-093;
+
+do
+
+fsl_sub -N fs${suj} recon-all -all -subject ${suj}	\
+-i $data/$suj/anat/${suj}_T1w_N4.nii.gz
+
+done
+```
 
 ## Convertir de Freesurfer a SUMA
 
 ```@SUMA_Make_Spec_FS -sid sub-20 -NIFTI```
+
+Ejemplo de script en Cluster C13:
+
+```
+#!/bin/bash
+
+module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
+
+export data=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/raw20fs
+
+for suj in sub-020 sub-021 sub-022 sub-023 sub-024 sub-025  \
+sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 \
+sub-033 sub-034 sub-035 sub-036 sub-038 sub-091 sub-093;
+
+do
+
+cd ${data}/${suj}
+
+fsl_sub -N FS2SUMA_$suj @SUMA_Make_Spec_FS -sid ${suj} -NIFTI
+
+done
+```
 
 ## Revisa los resultados de Freesurfer con SUMA
 
@@ -50,15 +106,26 @@ Se corre con el comando siguiente, se puede hacer como script.
 Script
 
 ```
-#!/bin/tcsh
+#!/bin/bash
 
-set mainpath="/misc/tezca/egarza/Practica/afniproc"
-set SUMA="/misc/tezca/egarza/Practica/afniproc/SUMA"
+module load freesurfer/7.4.1 fsl/6.0.7.4 afni/25.2.13 ANTs/2.4.4
 
-@SSwarper -input $mainpath/sub-20_T1w_N4.nii                    \
-                    -subid $mainpath/sub20                      \
-                    -odir  $mainpath/sub20_anat_warped  \
+export data=/misc/tezca/egarza/afni_practice2025/raw20
+export derivatives=/tezca/egarza/afni_practice2025/derivatives_raw20
+export output=/misc/tezca/egarza/afni_practice2025/derivatives_raw20/afniproc/AFNI_01_SSWarp
+
+for suj in sub-021 sub-022 sub-023 sub-024 sub-025  \
+sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 \
+sub-033 sub-034 sub-035 sub-036 sub-038 sub-091;
+
+do
+
+fsl_sub -N SSWarper_${suj} @SSwarper -input ${data}/${suj}/anat/${suj}_T1w_N4.nii.gz	\
+                    -subid ${output}/${suj}	\
+                    -odir  ${output}/${suj}_anat_warped	\
                     -base  MNI152_2009_template_SSW.nii.gz
+
+done
 ```
 
 ## Correr AFNI PROC
