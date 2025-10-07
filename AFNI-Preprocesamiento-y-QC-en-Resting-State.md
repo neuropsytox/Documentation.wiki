@@ -158,4 +158,11 @@ Luego correr esto para abrir el archivo y poder ahora si escribir. `Rate` debe e
 open_apqc.py -infiles QC_*/index.html
 ```
 
+# Extracción de GCOR
+
+Corregir Global Signal es aún un gran tema y soy partidario de no hacerlo, pero hay que hacer algo para seguir corrigiendo por señales fisiológicas y movimiento. En AFNI recomiendan [GCOR](https://afni.nimh.nih.gov/pub/dist/edu/latest/RestingState_Denoising/RestingState_Denoising.pdf). Este se extrae ya de `afni_proc.py`:
+
+ ```
+grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}'
+```
 
