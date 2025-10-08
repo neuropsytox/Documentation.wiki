@@ -318,6 +318,42 @@ fsl_sub -N CORR-PCC-$suj 3dNetCorr -inset $output/${suj}.rest.results/errts.${su
 done
 ```
 
+# Generar mapa de conectividad media
+
+Se puede sacar una lista fácilmente:
+
+`ls sub-*.rest.results/sub-*.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD`
+
+luego copiar esto a un script
+
+`touch meanCorr.sh`
+
+```
+3dMean -prefix meanCorr sub-021.rest.results/sub-021.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-022.rest.results/sub-022.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-023.rest.results/sub-023.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-024.rest.results/sub-024.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-025.rest.results/sub-025.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-026.rest.results/sub-026.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-027.rest.results/sub-027.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-028.rest.results/sub-028.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-029.rest.results/sub-029.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-030.rest.results/sub-030.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-031.rest.results/sub-031.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-032.rest.results/sub-032.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-033.rest.results/sub-033.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-034.rest.results/sub-034.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-035.rest.results/sub-035.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-036.rest.results/sub-036.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-038.rest.results/sub-038.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD       \
+sub-091.rest.results/sub-091.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD
+```
+
+`bash meanCorr.sh`
+
+Al final obtenemos un mapa de la correlación Promedio de los sujetos. Esto solo para fines de visualización.
+
+
 # Análisis
 
 Ya con todos los mapas de correlacion en Z para análisis, se debe escoger el tipo de análisis. Para este ejemplo, usaré `3dttest++` ya que es una comparación simple entre grupos.
