@@ -2,6 +2,7 @@
   + [For Newbies](./For-Newbies)
   + [Lab Manual and Code of Conduct](./Lab-Manual-and-Code-of-Conduct)
   + [Lab Data Organization](./Lab-Data-Organization)
++ [SUDMEX_CONN](https://github.com/neuropsytox/SUDMEX_CONN)
 + Bruker
   + [Acquire rsfMRI Bruker 7T](./Acquire-rsfMRI-Bruker-7T)
   + [Acquire T2w in vivo Bruker](./Acquire-T2w-in-vivo-Bruker)
@@ -18,6 +19,7 @@
   + [AFNI QC Rápido](./AFNI-QC-R%C3%A1pido)
 + fMRIprep
   + [fMRIprep preprocessing](./FMRIPREP-preprocessing)
++ [DeepLabCut](https://github.com/neuropsytox/DeepLabCut_analysis_Neuropsytox)
 + Lab Methods 
   + [Blood Alcohol Concentration (BAC)](./Blood-Alcohol-Concentration-(BAC))
   + [Conditioned Place Preference (CPP)](./Conditioned-Place-Preference-(CPP))
