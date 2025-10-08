@@ -395,7 +395,7 @@ Crear lista de sujetos
 grep subject sub-*.rest.results/out.ss_review.*.txt  | awk '{print $4}' > subjects.txt
 ```
 
-Crear lista de valores GCOR
+Crear lista de valores GCOR (En este ejemplo usaremos GCOR que es el Global Signal Media de cada sujeto, pero puede ser edad o cualquier otra variable)
 
 ```
 grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}' > GCOR.txt
