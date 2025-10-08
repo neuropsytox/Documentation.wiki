@@ -387,4 +387,58 @@ Ya con todos los mapas de correlacion en Z para análisis, se debe escoger el ti
 
 Al final ya nos da el archivo `stat.ttest+tlrc` que podemos abrir con AFNI para revisar los resultados.
 
+# Con Covariables
+
+Crear lista de sujetos
+
+```
+grep subject sub-*.rest.results/out.ss_review.*.txt  | awk '{print $4}' > subjects.txt
+```
+
+Crear lista de valores GCOR
+
+```
+grep GCOR sub-*.rest.results/out.ss_review.*.txt  | awk '{print $5}' > GCOR.txt
+```
+
+Combinar
+
+```
+paste subjects.txt GCOR.txt > covariates.txt
+```
+
+Hay que editar para agregar los nombres de cada columna
+
+Script de 3dttest++
+
+```
+3dttest++ -prefix stat.covar.ttest                         \
+          -AminusB                                     \
+          -setA CN                                   \
+            sub-021 "sub-021.rest.results/sub-021.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-022 "sub-022.rest.results/sub-022.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-028 "sub-028.rest.results/sub-028.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-029 "sub-029.rest.results/sub-029.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-031 "sub-031.rest.results/sub-031.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-032 "sub-032.rest.results/sub-032.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-033 "sub-033.rest.results/sub-033.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-036 "sub-036.rest.results/sub-036.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-038 "sub-038.rest.results/sub-038.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+          -setB SU                                   \
+            sub-023 "sub-023.rest.results/sub-023.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-024 "sub-024.rest.results/sub-024.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-025 "sub-025.rest.results/sub-025.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-026 "sub-026.rest.results/sub-026.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-027 "sub-027.rest.results/sub-027.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-030 "sub-030.rest.results/sub-030.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-034 "sub-034.rest.results/sub-034.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-035 "sub-035.rest.results/sub-035.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            sub-091 "sub-091.rest.results/sub-091.CORR-PCC_000_INDIV/WB_Z_ROI_001+tlrc.HEAD"    \
+            -covariates covariates.txt
+```
+
+`bash ttest_3`
+
+
+
 
