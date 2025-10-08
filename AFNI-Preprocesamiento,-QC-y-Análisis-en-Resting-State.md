@@ -353,7 +353,7 @@ sub-091.rest.results/sub-091.CORR-PCC_000_INDIV/WB_CORR_ROI_001+tlrc.HEAD
 
 Al final obtenemos un mapa de la correlación Promedio de los sujetos. Esto solo para fines de visualización.
 
-![meanCorr](https://www.canva.com/design/DAG1KN-yEsI/AuTvx2ab3bsXVB9tVspsXw/edit?utm_content=DAG1KN-yEsI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+![meanCorr](https://www.canva.com/design/DAG1KN-yEsI/Clkq_MGUeq7x_bo5ynhJ5w/view?utm_content=DAG1KN-yEsI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h860f903b18)
 
 # Análisis
 
