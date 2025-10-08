@@ -23,7 +23,7 @@
   + [Conditioned Place Preference (CPP)](./Conditioned-Place-Preference-(CPP))
   + [Elevated Plus Maze (EPM)](./Elevated-Plus-Maze-(EPM))
   + [Outline IA2BC](./Experiment-outline-IA2BC)
-  + [Intermittent Access Two Bottle Choice (IA2BC) (./Intermittent-Access-Two-Bottle-Choice-(IA2BC))
+  + [Intermittent Access Two Bottle Choice (IA2BC)](./Intermittent-Access-Two-Bottle-Choice-(IA2BC))
   + [Fixed Brains for MRI](https://github.com/neuropsytox/Documentation/wiki/Fixed-Brains-for-MRI)
   + [Novel Object Recognition (NOR)](./Novel-Object-Recognition-(NOR))
   + [Aproximaciones sucesivas con morfina](./Protocolo-de-Aproximaciones-Sucesivas-con-Morfina)
