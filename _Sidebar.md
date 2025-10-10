@@ -15,7 +15,7 @@
   + [Display & Register](./Display-&-Register:-Tools-for-MINC-visualization)
 + AFNI
   + [AFNI Arreglar scripts](./AFNI-Arreglar-scripts)
-  + [AFNI Preprocesamiento y QC en Resting State](./AFNI-Preprocesamiento,-QC-y-Análisis-en-Resting-State)
+  + [AFNI Preprocesamiento y QC en Resting State](./AFNI-Preprocesamiento,-QC-y-Análisis-Seed‐based-en-Resting-State)
   + [AFNI QC Rápido](./AFNI-QC-R%C3%A1pido)
 + fMRIprep
   + [fMRIprep preprocessing](./FMRIPREP-preprocessing)
