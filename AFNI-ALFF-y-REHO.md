@@ -113,3 +113,8 @@ Finalmente, ya podemos correr los scripts creados individualmente en el cluster 
 for suj in sub-021 sub-022 sub-023 sub-024 sub-025 sub-026 sub-027 sub-028 sub-029 sub-030 sub-031 sub-032 sub-033 sub-034 sub-035 sub-036 sub-038 sub-091; do fsl_sub -N afniproc_$suj tcsh -xef $suj/proc.$suj.rest 2>&1 | tee $suj/output.proc.$suj.rest; done
 ```
 
+Para determinar ALFF y fALFF se usa [`3dRSFC`](https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dRSFC.html). 
+
+```
+3dRSFC 0.01 0.1 file
+```
