@@ -334,3 +334,5 @@ The simplest way to run is using `fsl_sub`:
 ```
 fsl_sub -N fmriprep bash fmriprep.test
 ```
+
+## Puedes consultar tambien la entrada en la wiki de [Don Clusterio](https://github.com/c13inb/c13inb.github.io/wiki/fmriprep-(contenedor))
