@@ -19,8 +19,10 @@
   + [AFNI QC Rápido](./AFNI-QC-R%C3%A1pido)
 + fMRIprep
   + [fMRIprep preprocessing](./FMRIPREP-preprocessing)
-+ [DeepLabCut](https://github.com/neuropsytox/DeepLabCut_analysis_Neuropsytox)
-+ [CONN en Don Clusterio](https://github.com/c13inb/c13inb.github.io/wiki/CONN_para_analisis_rsfMRI)
++ DeepLabCut
+  + [DeepLabCut](https://github.com/neuropsytox/DeepLabCut_analysis_Neuropsytox)
++ CONN
+  + [CONN en Don Clusterio](https://github.com/c13inb/c13inb.github.io/wiki/CONN_para_analisis_rsfMRI)
 + Lab Methods 
   + [Blood Alcohol Concentration (BAC)](./Blood-Alcohol-Concentration-(BAC))
   + [Conditioned Place Preference (CPP)](./Conditioned-Place-Preference-(CPP))
