@@ -19,6 +19,7 @@
   + [AFNI QC Rápido](./AFNI-QC-R%C3%A1pido)
 + fMRIprep
   + [fMRIprep preprocessing](./FMRIPREP-preprocessing)
+  + [fMRIprep en Don Clusterio (contenedores)](https://github.com/c13inb/c13inb.github.io/wiki/fmriprep-(contenedor))
 + DeepLabCut
   + [DeepLabCut](https://github.com/neuropsytox/DeepLabCut_analysis_Neuropsytox)
 + CONN
