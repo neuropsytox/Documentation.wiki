@@ -24,7 +24,7 @@ sudo docker run -ti --rm \
 -v $curso/derivatives/mriqc:/out \
 nipreps/mriqc \
 /data /out \
-participant --participant_label 112 115 206 310 417 516 603 607
+participant --participant-label 112 115 206 310 417 516 603 607
 ```
 
 ## Correr MRIQC en muchos grupo
